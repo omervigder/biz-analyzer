@@ -1,0 +1,48 @@
+cubes:
+  - name: stores
+    sql_table: gold.store_dim
+
+    measures:
+      - name: store_count
+        type: count
+        description: Total number of stores
+
+      - name: total_floor_area
+        type: sum
+        sql: floor_area_sqft
+        description: Combined floor area across all stores
+
+      - name: avg_attraction_weight
+        type: avg
+        sql: attraction_weight
+        description: Average store attractiveness score
+
+    dimensions:
+      - name: store_id
+        type: number
+        sql: store_id
+        primary_key: true
+
+      - name: name
+        type: string
+        sql: name
+
+      - name: lat
+        type: number
+        sql: lat
+
+      - name: lon
+        type: number
+        sql: lon
+
+      - name: floor_area_sqft
+        type: number
+        sql: floor_area_sqft
+
+      - name: attraction_weight
+        type: number
+        sql: attraction_weight
+
+      - name: region
+        type: string
+        sql: region

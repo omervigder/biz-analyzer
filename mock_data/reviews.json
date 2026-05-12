@@ -1,0 +1,2002 @@
+[
+  {
+    "review_id": 1,
+    "product": "Smart Watch",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_5367",
+    "date": "2025-02-27",
+    "verified_purchase": true,
+    "helpful_votes": 2
+  },
+  {
+    "review_id": 2,
+    "product": "Yoga Mat",
+    "text": "Decent for the price. Not the best but not terrible either. ",
+    "rating": 3,
+    "author": "Customer_3615",
+    "date": "2025-03-11",
+    "verified_purchase": true,
+    "helpful_votes": 44
+  },
+  {
+    "review_id": 3,
+    "product": "Protein Shake Mix",
+    "text": "Very happy with this. It exceeded my expectations in every way. Pretty good.",
+    "rating": 4,
+    "author": "Customer_2435",
+    "date": "2025-10-13",
+    "verified_purchase": false,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 4,
+    "product": "Air Purifier",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_2519",
+    "date": "2025-11-05",
+    "verified_purchase": false,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 5,
+    "product": "Blender Pro",
+    "text": "Good blender pro overall. Minor packaging issue but blender pro itself is great. Not worth it.",
+    "rating": 4,
+    "author": "Customer_8688",
+    "date": "2025-01-25",
+    "verified_purchase": true,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 6,
+    "product": "Air Purifier",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Terrible quality.",
+    "rating": 1,
+    "author": "Customer_9635",
+    "date": "2025-10-26",
+    "verified_purchase": true,
+    "helpful_votes": 0
+  },
+  {
+    "review_id": 7,
+    "product": "Blender Pro",
+    "text": "Decent for the price. Not the best but not terrible either. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_8964",
+    "date": "2025-09-22",
+    "verified_purchase": true,
+    "helpful_votes": 32
+  },
+  {
+    "review_id": 8,
+    "product": "Protein Shake Mix",
+    "text": "Love this protein shake mix! Works exactly as advertised. Great quality and fast shipping. ",
+    "rating": 5,
+    "author": "Customer_8977",
+    "date": "2025-11-09",
+    "verified_purchase": false,
+    "helpful_votes": 21
+  },
+  {
+    "review_id": 9,
+    "product": "Blender Pro",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Highly recommend!",
+    "rating": 2,
+    "author": "Customer_8483",
+    "date": "2025-07-19",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 10,
+    "product": "Wireless Earbuds",
+    "text": "Very happy with this. It exceeded my expectations in every way. Not worth it.",
+    "rating": 4,
+    "author": "Customer_1210",
+    "date": "2025-06-08",
+    "verified_purchase": true,
+    "helpful_votes": 32
+  },
+  {
+    "review_id": 11,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. Pretty good.",
+    "rating": 2,
+    "author": "Customer_4823",
+    "date": "2025-09-16",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 12,
+    "product": "Air Purifier",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Pretty good.",
+    "rating": 2,
+    "author": "Customer_1723",
+    "date": "2025-01-05",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 13,
+    "product": "Yoga Mat",
+    "text": "Good yoga mat overall. Minor packaging issue but yoga mat itself is great. Pretty good.",
+    "rating": 4,
+    "author": "Customer_7887",
+    "date": "2025-01-04",
+    "verified_purchase": true,
+    "helpful_votes": 32
+  },
+  {
+    "review_id": 14,
+    "product": "Wireless Earbuds",
+    "text": "It is okay. Does what it says but nothing special. Average quality. ",
+    "rating": 3,
+    "author": "Customer_9778",
+    "date": "2025-07-03",
+    "verified_purchase": true,
+    "helpful_votes": 40
+  },
+  {
+    "review_id": 15,
+    "product": "Running Shoes Pro",
+    "text": "Decent for the price. Not the best but not terrible either. Not worth it.",
+    "rating": 3,
+    "author": "Customer_8741",
+    "date": "2025-01-25",
+    "verified_purchase": true,
+    "helpful_votes": 26
+  },
+  {
+    "review_id": 16,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Will buy again.",
+    "rating": 3,
+    "author": "Customer_7865",
+    "date": "2025-02-23",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 17,
+    "product": "Organic Coffee",
+    "text": "It is okay. Does what it says but nothing special. Average quality. ",
+    "rating": 3,
+    "author": "Customer_1936",
+    "date": "2025-09-13",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 18,
+    "product": "Smart Watch",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_7037",
+    "date": "2025-03-18",
+    "verified_purchase": true,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 19,
+    "product": "Protein Shake Mix",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Pretty good.",
+    "rating": 5,
+    "author": "Customer_8080",
+    "date": "2025-01-24",
+    "verified_purchase": false,
+    "helpful_votes": 42
+  },
+  {
+    "review_id": 20,
+    "product": "Yoga Mat",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_8391",
+    "date": "2025-05-14",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 21,
+    "product": "Yoga Mat",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Terrible quality.",
+    "rating": 5,
+    "author": "Customer_3250",
+    "date": "2025-06-17",
+    "verified_purchase": false,
+    "helpful_votes": 46
+  },
+  {
+    "review_id": 22,
+    "product": "Organic Coffee",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Not worth it.",
+    "rating": 3,
+    "author": "Customer_2521",
+    "date": "2025-05-17",
+    "verified_purchase": true,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 23,
+    "product": "Blender Pro",
+    "text": "Good product overall. Minor packaging issue but product itself is great. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_2316",
+    "date": "2025-04-17",
+    "verified_purchase": false,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 24,
+    "product": "Smart Watch",
+    "text": "Very happy with this. It exceeded my expectations in every way. ",
+    "rating": 4,
+    "author": "Customer_6194",
+    "date": "2025-02-11",
+    "verified_purchase": true,
+    "helpful_votes": 8
+  },
+  {
+    "review_id": 25,
+    "product": "Protein Shake Mix",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_9065",
+    "date": "2025-12-13",
+    "verified_purchase": true,
+    "helpful_votes": 16
+  },
+  {
+    "review_id": 26,
+    "product": "Air Purifier",
+    "text": "Overpriced for what you get. Competitors offer much better options. Will buy again.",
+    "rating": 2,
+    "author": "Customer_9212",
+    "date": "2025-03-20",
+    "verified_purchase": true,
+    "helpful_votes": 50
+  },
+  {
+    "review_id": 27,
+    "product": "Air Purifier",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Terrible quality.",
+    "rating": 1,
+    "author": "Customer_3004",
+    "date": "2025-12-02",
+    "verified_purchase": true,
+    "helpful_votes": 29
+  },
+  {
+    "review_id": 28,
+    "product": "Blender Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Will buy again.",
+    "rating": 3,
+    "author": "Customer_8357",
+    "date": "2025-06-26",
+    "verified_purchase": true,
+    "helpful_votes": 11
+  },
+  {
+    "review_id": 29,
+    "product": "Running Shoes Pro",
+    "text": "Decent for the price. Not the best but not terrible either. Pretty good.",
+    "rating": 3,
+    "author": "Customer_9199",
+    "date": "2025-05-27",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 30,
+    "product": "Yoga Mat",
+    "text": "Decent for the price. Not the best but not terrible either. Not worth it.",
+    "rating": 3,
+    "author": "Customer_3004",
+    "date": "2025-05-17",
+    "verified_purchase": true,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 31,
+    "product": "Blender Pro",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_5890",
+    "date": "2025-02-15",
+    "verified_purchase": true,
+    "helpful_votes": 45
+  },
+  {
+    "review_id": 32,
+    "product": "Organic Coffee",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Not worth it.",
+    "rating": 3,
+    "author": "Customer_8196",
+    "date": "2025-10-19",
+    "verified_purchase": true,
+    "helpful_votes": 44
+  },
+  {
+    "review_id": 33,
+    "product": "Smart Watch",
+    "text": "Mixed feelings. Some features are great, others need improvement. ",
+    "rating": 3,
+    "author": "Customer_3985",
+    "date": "2025-02-01",
+    "verified_purchase": true,
+    "helpful_votes": 31
+  },
+  {
+    "review_id": 34,
+    "product": "Protein Shake Mix",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_8705",
+    "date": "2025-09-05",
+    "verified_purchase": true,
+    "helpful_votes": 23
+  },
+  {
+    "review_id": 35,
+    "product": "Organic Coffee",
+    "text": "Stopped working after a month. No response from support team. ",
+    "rating": 1,
+    "author": "Customer_8592",
+    "date": "2025-09-20",
+    "verified_purchase": true,
+    "helpful_votes": 18
+  },
+  {
+    "review_id": 36,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. Pretty good.",
+    "rating": 2,
+    "author": "Customer_4728",
+    "date": "2025-12-03",
+    "verified_purchase": true,
+    "helpful_votes": 18
+  },
+  {
+    "review_id": 37,
+    "product": "Blender Pro",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. ",
+    "rating": 5,
+    "author": "Customer_1212",
+    "date": "2025-08-22",
+    "verified_purchase": false,
+    "helpful_votes": 2
+  },
+  {
+    "review_id": 38,
+    "product": "Protein Shake Mix",
+    "text": "Good protein shake mix overall. Minor packaging issue but protein shake mix itself is great. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_4179",
+    "date": "2025-05-16",
+    "verified_purchase": true,
+    "helpful_votes": 29
+  },
+  {
+    "review_id": 39,
+    "product": "Smart Watch",
+    "text": "Very happy with this. It exceeded my expectations in every way. ",
+    "rating": 4,
+    "author": "Customer_8253",
+    "date": "2025-10-18",
+    "verified_purchase": true,
+    "helpful_votes": 12
+  },
+  {
+    "review_id": 40,
+    "product": "Wireless Earbuds",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Pretty good.",
+    "rating": 2,
+    "author": "Customer_7658",
+    "date": "2025-08-04",
+    "verified_purchase": false,
+    "helpful_votes": 27
+  },
+  {
+    "review_id": 41,
+    "product": "Blender Pro",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Will buy again.",
+    "rating": 1,
+    "author": "Customer_9080",
+    "date": "2025-03-07",
+    "verified_purchase": true,
+    "helpful_votes": 15
+  },
+  {
+    "review_id": 42,
+    "product": "Organic Coffee",
+    "text": "Love this organic coffee! Works exactly as advertised. Great quality and fast shipping. ",
+    "rating": 5,
+    "author": "Customer_7613",
+    "date": "2025-01-01",
+    "verified_purchase": true,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 43,
+    "product": "Running Shoes Pro",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Will buy again.",
+    "rating": 2,
+    "author": "Customer_8137",
+    "date": "2025-12-10",
+    "verified_purchase": true,
+    "helpful_votes": 19
+  },
+  {
+    "review_id": 44,
+    "product": "Smart Watch",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. ",
+    "rating": 5,
+    "author": "Customer_6321",
+    "date": "2025-04-17",
+    "verified_purchase": false,
+    "helpful_votes": 23
+  },
+  {
+    "review_id": 45,
+    "product": "Protein Shake Mix",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Pretty good.",
+    "rating": 1,
+    "author": "Customer_4638",
+    "date": "2025-09-22",
+    "verified_purchase": true,
+    "helpful_votes": 25
+  },
+  {
+    "review_id": 46,
+    "product": "Organic Coffee",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Pretty good.",
+    "rating": 2,
+    "author": "Customer_1697",
+    "date": "2025-05-05",
+    "verified_purchase": true,
+    "helpful_votes": 46
+  },
+  {
+    "review_id": 47,
+    "product": "Wireless Earbuds",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_6781",
+    "date": "2025-09-20",
+    "verified_purchase": false,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 48,
+    "product": "Smart Watch",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_1773",
+    "date": "2025-02-17",
+    "verified_purchase": true,
+    "helpful_votes": 48
+  },
+  {
+    "review_id": 49,
+    "product": "Yoga Mat",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. ",
+    "rating": 5,
+    "author": "Customer_4374",
+    "date": "2025-07-06",
+    "verified_purchase": true,
+    "helpful_votes": 30
+  },
+  {
+    "review_id": 50,
+    "product": "Running Shoes Pro",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. ",
+    "rating": 5,
+    "author": "Customer_2414",
+    "date": "2025-06-02",
+    "verified_purchase": false,
+    "helpful_votes": 14
+  },
+  {
+    "review_id": 51,
+    "product": "Blender Pro",
+    "text": "Mixed feelings. Some features are great, others need improvement. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_7630",
+    "date": "2025-01-02",
+    "verified_purchase": false,
+    "helpful_votes": 29
+  },
+  {
+    "review_id": 52,
+    "product": "Wireless Earbuds",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_6880",
+    "date": "2025-08-26",
+    "verified_purchase": true,
+    "helpful_votes": 15
+  },
+  {
+    "review_id": 53,
+    "product": "Blender Pro",
+    "text": "Very happy with this. It exceeded my expectations in every way. Will buy again.",
+    "rating": 4,
+    "author": "Customer_2464",
+    "date": "2025-11-01",
+    "verified_purchase": true,
+    "helpful_votes": 42
+  },
+  {
+    "review_id": 54,
+    "product": "Yoga Mat",
+    "text": "Decent for the price. Not the best but not terrible either. ",
+    "rating": 3,
+    "author": "Customer_1997",
+    "date": "2025-01-18",
+    "verified_purchase": false,
+    "helpful_votes": 15
+  },
+  {
+    "review_id": 55,
+    "product": "Organic Coffee",
+    "text": "Good product overall. Minor packaging issue but product itself is great. ",
+    "rating": 4,
+    "author": "Customer_1013",
+    "date": "2025-10-25",
+    "verified_purchase": true,
+    "helpful_votes": 34
+  },
+  {
+    "review_id": 56,
+    "product": "Blender Pro",
+    "text": "Good blender pro overall. Minor packaging issue but blender pro itself is great. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_7025",
+    "date": "2025-06-21",
+    "verified_purchase": false,
+    "helpful_votes": 26
+  },
+  {
+    "review_id": 57,
+    "product": "Running Shoes Pro",
+    "text": "Stopped working after a month. No response from support team. Not worth it.",
+    "rating": 1,
+    "author": "Customer_6135",
+    "date": "2025-12-27",
+    "verified_purchase": false,
+    "helpful_votes": 22
+  },
+  {
+    "review_id": 58,
+    "product": "Running Shoes Pro",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. ",
+    "rating": 2,
+    "author": "Customer_7201",
+    "date": "2025-12-06",
+    "verified_purchase": true,
+    "helpful_votes": 28
+  },
+  {
+    "review_id": 59,
+    "product": "Wireless Earbuds",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_9749",
+    "date": "2025-04-13",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 60,
+    "product": "Organic Coffee",
+    "text": "Very happy with this. It exceeded my expectations in every way. Pretty good.",
+    "rating": 4,
+    "author": "Customer_8878",
+    "date": "2025-05-21",
+    "verified_purchase": true,
+    "helpful_votes": 34
+  },
+  {
+    "review_id": 61,
+    "product": "Blender Pro",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_1509",
+    "date": "2025-11-22",
+    "verified_purchase": false,
+    "helpful_votes": 12
+  },
+  {
+    "review_id": 62,
+    "product": "Protein Shake Mix",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_2661",
+    "date": "2025-05-04",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 63,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Not worth it.",
+    "rating": 3,
+    "author": "Customer_3131",
+    "date": "2025-05-14",
+    "verified_purchase": false,
+    "helpful_votes": 16
+  },
+  {
+    "review_id": 64,
+    "product": "Wireless Earbuds",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. ",
+    "rating": 2,
+    "author": "Customer_6403",
+    "date": "2025-05-26",
+    "verified_purchase": true,
+    "helpful_votes": 48
+  },
+  {
+    "review_id": 65,
+    "product": "Smart Watch",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Will buy again.",
+    "rating": 1,
+    "author": "Customer_1087",
+    "date": "2025-02-27",
+    "verified_purchase": false,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 66,
+    "product": "Air Purifier",
+    "text": "Stopped working after a month. No response from support team. ",
+    "rating": 1,
+    "author": "Customer_6878",
+    "date": "2025-11-06",
+    "verified_purchase": true,
+    "helpful_votes": 8
+  },
+  {
+    "review_id": 67,
+    "product": "Running Shoes Pro",
+    "text": "Decent for the price. Not the best but not terrible either. Will buy again.",
+    "rating": 3,
+    "author": "Customer_1070",
+    "date": "2025-07-05",
+    "verified_purchase": true,
+    "helpful_votes": 5
+  },
+  {
+    "review_id": 68,
+    "product": "Smart Watch",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. ",
+    "rating": 5,
+    "author": "Customer_7391",
+    "date": "2025-05-03",
+    "verified_purchase": true,
+    "helpful_votes": 7
+  },
+  {
+    "review_id": 69,
+    "product": "Blender Pro",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. ",
+    "rating": 1,
+    "author": "Customer_9906",
+    "date": "2025-12-07",
+    "verified_purchase": true,
+    "helpful_votes": 19
+  },
+  {
+    "review_id": 70,
+    "product": "Yoga Mat",
+    "text": "Would not recommend. Customer service was unhelpful and yoga mat quality is poor. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_3380",
+    "date": "2025-05-10",
+    "verified_purchase": true,
+    "helpful_votes": 12
+  },
+  {
+    "review_id": 71,
+    "product": "Organic Coffee",
+    "text": "Decent for the price. Not the best but not terrible either. Pretty good.",
+    "rating": 3,
+    "author": "Customer_2075",
+    "date": "2025-03-06",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 72,
+    "product": "Wireless Earbuds",
+    "text": "Very happy with this. It exceeded my expectations in every way. Will buy again.",
+    "rating": 4,
+    "author": "Customer_7565",
+    "date": "2025-10-23",
+    "verified_purchase": true,
+    "helpful_votes": 27
+  },
+  {
+    "review_id": 73,
+    "product": "Yoga Mat",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_4542",
+    "date": "2025-02-15",
+    "verified_purchase": false,
+    "helpful_votes": 34
+  },
+  {
+    "review_id": 74,
+    "product": "Smart Watch",
+    "text": "Stopped working after a month. No response from support team. Will buy again.",
+    "rating": 1,
+    "author": "Customer_1583",
+    "date": "2025-03-28",
+    "verified_purchase": true,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 75,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_8741",
+    "date": "2025-10-13",
+    "verified_purchase": true,
+    "helpful_votes": 11
+  },
+  {
+    "review_id": 76,
+    "product": "Blender Pro",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_2702",
+    "date": "2025-02-02",
+    "verified_purchase": true,
+    "helpful_votes": 42
+  },
+  {
+    "review_id": 77,
+    "product": "Protein Shake Mix",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_5947",
+    "date": "2025-06-17",
+    "verified_purchase": true,
+    "helpful_votes": 16
+  },
+  {
+    "review_id": 78,
+    "product": "Blender Pro",
+    "text": "Good blender pro overall. Minor packaging issue but blender pro itself is great. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_9669",
+    "date": "2025-11-18",
+    "verified_purchase": false,
+    "helpful_votes": 0
+  },
+  {
+    "review_id": 79,
+    "product": "Protein Shake Mix",
+    "text": "Stopped working after a month. No response from support team. Terrible quality.",
+    "rating": 1,
+    "author": "Customer_2656",
+    "date": "2025-08-21",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 80,
+    "product": "Running Shoes Pro",
+    "text": "Mixed feelings. Some features are great, others need improvement. ",
+    "rating": 3,
+    "author": "Customer_8625",
+    "date": "2025-06-21",
+    "verified_purchase": true,
+    "helpful_votes": 34
+  },
+  {
+    "review_id": 81,
+    "product": "Yoga Mat",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. ",
+    "rating": 1,
+    "author": "Customer_7142",
+    "date": "2025-01-19",
+    "verified_purchase": false,
+    "helpful_votes": 23
+  },
+  {
+    "review_id": 82,
+    "product": "Blender Pro",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. ",
+    "rating": 1,
+    "author": "Customer_2193",
+    "date": "2025-04-19",
+    "verified_purchase": true,
+    "helpful_votes": 8
+  },
+  {
+    "review_id": 83,
+    "product": "Wireless Earbuds",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Pretty good.",
+    "rating": 2,
+    "author": "Customer_9612",
+    "date": "2025-04-21",
+    "verified_purchase": true,
+    "helpful_votes": 31
+  },
+  {
+    "review_id": 84,
+    "product": "Yoga Mat",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_7819",
+    "date": "2025-11-09",
+    "verified_purchase": true,
+    "helpful_votes": 30
+  },
+  {
+    "review_id": 85,
+    "product": "Organic Coffee",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_1864",
+    "date": "2025-12-17",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 86,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. ",
+    "rating": 3,
+    "author": "Customer_3740",
+    "date": "2025-11-22",
+    "verified_purchase": true,
+    "helpful_votes": 11
+  },
+  {
+    "review_id": 87,
+    "product": "Organic Coffee",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_3992",
+    "date": "2025-08-17",
+    "verified_purchase": true,
+    "helpful_votes": 30
+  },
+  {
+    "review_id": 88,
+    "product": "Smart Watch",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_9272",
+    "date": "2025-11-15",
+    "verified_purchase": true,
+    "helpful_votes": 27
+  },
+  {
+    "review_id": 89,
+    "product": "Air Purifier",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_8034",
+    "date": "2025-07-23",
+    "verified_purchase": false,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 90,
+    "product": "Air Purifier",
+    "text": "Mixed feelings. Some features are great, others need improvement. ",
+    "rating": 3,
+    "author": "Customer_6778",
+    "date": "2025-06-11",
+    "verified_purchase": true,
+    "helpful_votes": 44
+  },
+  {
+    "review_id": 91,
+    "product": "Air Purifier",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. ",
+    "rating": 2,
+    "author": "Customer_6589",
+    "date": "2025-11-08",
+    "verified_purchase": false,
+    "helpful_votes": 8
+  },
+  {
+    "review_id": 92,
+    "product": "Air Purifier",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_8682",
+    "date": "2025-07-21",
+    "verified_purchase": true,
+    "helpful_votes": 22
+  },
+  {
+    "review_id": 93,
+    "product": "Protein Shake Mix",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Not worth it.",
+    "rating": 1,
+    "author": "Customer_9919",
+    "date": "2025-05-22",
+    "verified_purchase": false,
+    "helpful_votes": 13
+  },
+  {
+    "review_id": 94,
+    "product": "Running Shoes Pro",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Will buy again.",
+    "rating": 1,
+    "author": "Customer_9472",
+    "date": "2025-01-20",
+    "verified_purchase": true,
+    "helpful_votes": 26
+  },
+  {
+    "review_id": 95,
+    "product": "Air Purifier",
+    "text": "Decent for the price. Not the best but not terrible either. Will buy again.",
+    "rating": 3,
+    "author": "Customer_4005",
+    "date": "2025-06-08",
+    "verified_purchase": true,
+    "helpful_votes": 26
+  },
+  {
+    "review_id": 96,
+    "product": "Air Purifier",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_6883",
+    "date": "2025-09-13",
+    "verified_purchase": false,
+    "helpful_votes": 16
+  },
+  {
+    "review_id": 97,
+    "product": "Wireless Earbuds",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Will buy again.",
+    "rating": 5,
+    "author": "Customer_2350",
+    "date": "2025-02-14",
+    "verified_purchase": true,
+    "helpful_votes": 41
+  },
+  {
+    "review_id": 98,
+    "product": "Air Purifier",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_8329",
+    "date": "2025-12-02",
+    "verified_purchase": true,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 99,
+    "product": "Smart Watch",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_7167",
+    "date": "2025-12-11",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 100,
+    "product": "Protein Shake Mix",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_7419",
+    "date": "2025-09-11",
+    "verified_purchase": false,
+    "helpful_votes": 13
+  },
+  {
+    "review_id": 101,
+    "product": "Smart Watch",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Not worth it.",
+    "rating": 1,
+    "author": "Customer_3485",
+    "date": "2025-06-20",
+    "verified_purchase": true,
+    "helpful_votes": 14
+  },
+  {
+    "review_id": 102,
+    "product": "Running Shoes Pro",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. ",
+    "rating": 2,
+    "author": "Customer_3551",
+    "date": "2025-04-11",
+    "verified_purchase": true,
+    "helpful_votes": 30
+  },
+  {
+    "review_id": 103,
+    "product": "Organic Coffee",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. ",
+    "rating": 2,
+    "author": "Customer_3665",
+    "date": "2025-04-15",
+    "verified_purchase": true,
+    "helpful_votes": 21
+  },
+  {
+    "review_id": 104,
+    "product": "Air Purifier",
+    "text": "Mixed feelings. Some features are great, others need improvement. Not worth it.",
+    "rating": 3,
+    "author": "Customer_8149",
+    "date": "2025-12-10",
+    "verified_purchase": false,
+    "helpful_votes": 25
+  },
+  {
+    "review_id": 105,
+    "product": "Air Purifier",
+    "text": "Battery dies within 2 hours. False advertising on the specs. ",
+    "rating": 1,
+    "author": "Customer_6277",
+    "date": "2025-07-19",
+    "verified_purchase": true,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 106,
+    "product": "Organic Coffee",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Will buy again.",
+    "rating": 5,
+    "author": "Customer_7819",
+    "date": "2025-09-15",
+    "verified_purchase": true,
+    "helpful_votes": 17
+  },
+  {
+    "review_id": 107,
+    "product": "Organic Coffee",
+    "text": "Would not recommend. Customer service was unhelpful and organic coffee quality is poor. Will buy again.",
+    "rating": 1,
+    "author": "Customer_9524",
+    "date": "2025-04-23",
+    "verified_purchase": true,
+    "helpful_votes": 47
+  },
+  {
+    "review_id": 108,
+    "product": "Blender Pro",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Not worth it.",
+    "rating": 5,
+    "author": "Customer_8631",
+    "date": "2025-12-21",
+    "verified_purchase": true,
+    "helpful_votes": 10
+  },
+  {
+    "review_id": 109,
+    "product": "Protein Shake Mix",
+    "text": "It is okay. Does what it says but nothing special. Average quality. ",
+    "rating": 3,
+    "author": "Customer_5985",
+    "date": "2025-07-05",
+    "verified_purchase": false,
+    "helpful_votes": 17
+  },
+  {
+    "review_id": 110,
+    "product": "Organic Coffee",
+    "text": "Would not recommend. Customer service was unhelpful and organic coffee quality is poor. Will buy again.",
+    "rating": 1,
+    "author": "Customer_5861",
+    "date": "2025-04-19",
+    "verified_purchase": true,
+    "helpful_votes": 48
+  },
+  {
+    "review_id": 111,
+    "product": "Smart Watch",
+    "text": "Battery dies within 2 hours. False advertising on the specs. ",
+    "rating": 1,
+    "author": "Customer_4142",
+    "date": "2025-10-15",
+    "verified_purchase": false,
+    "helpful_votes": 10
+  },
+  {
+    "review_id": 112,
+    "product": "Yoga Mat",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. ",
+    "rating": 1,
+    "author": "Customer_3642",
+    "date": "2025-06-02",
+    "verified_purchase": false,
+    "helpful_votes": 2
+  },
+  {
+    "review_id": 113,
+    "product": "Organic Coffee",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_8129",
+    "date": "2025-03-04",
+    "verified_purchase": true,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 114,
+    "product": "Organic Coffee",
+    "text": "Love this organic coffee! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_3552",
+    "date": "2025-04-22",
+    "verified_purchase": true,
+    "helpful_votes": 28
+  },
+  {
+    "review_id": 115,
+    "product": "Protein Shake Mix",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_7550",
+    "date": "2025-01-20",
+    "verified_purchase": true,
+    "helpful_votes": 27
+  },
+  {
+    "review_id": 116,
+    "product": "Protein Shake Mix",
+    "text": "Decent for the price. Not the best but not terrible either. Will buy again.",
+    "rating": 3,
+    "author": "Customer_4152",
+    "date": "2025-04-10",
+    "verified_purchase": true,
+    "helpful_votes": 50
+  },
+  {
+    "review_id": 117,
+    "product": "Protein Shake Mix",
+    "text": "Mixed feelings. Some features are great, others need improvement. Terrible quality.",
+    "rating": 3,
+    "author": "Customer_4233",
+    "date": "2025-03-17",
+    "verified_purchase": false,
+    "helpful_votes": 31
+  },
+  {
+    "review_id": 118,
+    "product": "Wireless Earbuds",
+    "text": "Stopped working after a month. No response from support team. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_3903",
+    "date": "2025-12-01",
+    "verified_purchase": true,
+    "helpful_votes": 49
+  },
+  {
+    "review_id": 119,
+    "product": "Blender Pro",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_4796",
+    "date": "2025-10-14",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 120,
+    "product": "Smart Watch",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Not worth it.",
+    "rating": 1,
+    "author": "Customer_5358",
+    "date": "2025-04-05",
+    "verified_purchase": true,
+    "helpful_votes": 12
+  },
+  {
+    "review_id": 121,
+    "product": "Wireless Earbuds",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Not worth it.",
+    "rating": 5,
+    "author": "Customer_8999",
+    "date": "2025-02-06",
+    "verified_purchase": true,
+    "helpful_votes": 32
+  },
+  {
+    "review_id": 122,
+    "product": "Blender Pro",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. ",
+    "rating": 5,
+    "author": "Customer_8387",
+    "date": "2025-11-01",
+    "verified_purchase": false,
+    "helpful_votes": 21
+  },
+  {
+    "review_id": 123,
+    "product": "Air Purifier",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_8663",
+    "date": "2025-05-04",
+    "verified_purchase": true,
+    "helpful_votes": 30
+  },
+  {
+    "review_id": 124,
+    "product": "Yoga Mat",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Will buy again.",
+    "rating": 3,
+    "author": "Customer_6872",
+    "date": "2025-12-09",
+    "verified_purchase": true,
+    "helpful_votes": 33
+  },
+  {
+    "review_id": 125,
+    "product": "Wireless Earbuds",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_6681",
+    "date": "2025-06-27",
+    "verified_purchase": true,
+    "helpful_votes": 24
+  },
+  {
+    "review_id": 126,
+    "product": "Protein Shake Mix",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_6445",
+    "date": "2025-04-24",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 127,
+    "product": "Organic Coffee",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Pretty good.",
+    "rating": 1,
+    "author": "Customer_7093",
+    "date": "2025-07-06",
+    "verified_purchase": true,
+    "helpful_votes": 36
+  },
+  {
+    "review_id": 128,
+    "product": "Blender Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_1092",
+    "date": "2025-12-08",
+    "verified_purchase": true,
+    "helpful_votes": 14
+  },
+  {
+    "review_id": 129,
+    "product": "Organic Coffee",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Terrible quality.",
+    "rating": 1,
+    "author": "Customer_6634",
+    "date": "2025-08-26",
+    "verified_purchase": true,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 130,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. Not worth it.",
+    "rating": 2,
+    "author": "Customer_8440",
+    "date": "2025-11-02",
+    "verified_purchase": true,
+    "helpful_votes": 16
+  },
+  {
+    "review_id": 131,
+    "product": "Smart Watch",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Will buy again.",
+    "rating": 5,
+    "author": "Customer_3608",
+    "date": "2025-04-17",
+    "verified_purchase": false,
+    "helpful_votes": 41
+  },
+  {
+    "review_id": 132,
+    "product": "Blender Pro",
+    "text": "Good blender pro overall. Minor packaging issue but blender pro itself is great. ",
+    "rating": 4,
+    "author": "Customer_7253",
+    "date": "2025-10-14",
+    "verified_purchase": true,
+    "helpful_votes": 50
+  },
+  {
+    "review_id": 133,
+    "product": "Yoga Mat",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_4804",
+    "date": "2025-12-25",
+    "verified_purchase": true,
+    "helpful_votes": 41
+  },
+  {
+    "review_id": 134,
+    "product": "Wireless Earbuds",
+    "text": "Good wireless earbuds overall. Minor packaging issue but wireless earbuds itself is great. Will buy again.",
+    "rating": 4,
+    "author": "Customer_7839",
+    "date": "2025-05-25",
+    "verified_purchase": true,
+    "helpful_votes": 47
+  },
+  {
+    "review_id": 135,
+    "product": "Running Shoes Pro",
+    "text": "Mixed feelings. Some features are great, others need improvement. Will buy again.",
+    "rating": 3,
+    "author": "Customer_8607",
+    "date": "2025-07-08",
+    "verified_purchase": false,
+    "helpful_votes": 31
+  },
+  {
+    "review_id": 136,
+    "product": "Yoga Mat",
+    "text": "Love this yoga mat! Works exactly as advertised. Great quality and fast shipping. Will buy again.",
+    "rating": 5,
+    "author": "Customer_4162",
+    "date": "2025-04-01",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 137,
+    "product": "Air Purifier",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Pretty good.",
+    "rating": 5,
+    "author": "Customer_5768",
+    "date": "2025-11-07",
+    "verified_purchase": true,
+    "helpful_votes": 25
+  },
+  {
+    "review_id": 138,
+    "product": "Organic Coffee",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Will buy again.",
+    "rating": 1,
+    "author": "Customer_4153",
+    "date": "2025-01-22",
+    "verified_purchase": true,
+    "helpful_votes": 12
+  },
+  {
+    "review_id": 139,
+    "product": "Smart Watch",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Pretty good.",
+    "rating": 1,
+    "author": "Customer_5701",
+    "date": "2025-03-18",
+    "verified_purchase": true,
+    "helpful_votes": 20
+  },
+  {
+    "review_id": 140,
+    "product": "Organic Coffee",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Not worth it.",
+    "rating": 5,
+    "author": "Customer_4811",
+    "date": "2025-06-04",
+    "verified_purchase": true,
+    "helpful_votes": 3
+  },
+  {
+    "review_id": 141,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. ",
+    "rating": 2,
+    "author": "Customer_1686",
+    "date": "2025-11-20",
+    "verified_purchase": true,
+    "helpful_votes": 46
+  },
+  {
+    "review_id": 142,
+    "product": "Yoga Mat",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. Will buy again.",
+    "rating": 1,
+    "author": "Customer_4209",
+    "date": "2025-05-21",
+    "verified_purchase": true,
+    "helpful_votes": 28
+  },
+  {
+    "review_id": 143,
+    "product": "Smart Watch",
+    "text": "Would not recommend. Customer service was unhelpful and product quality is poor. Not worth it.",
+    "rating": 1,
+    "author": "Customer_5615",
+    "date": "2025-08-19",
+    "verified_purchase": true,
+    "helpful_votes": 43
+  },
+  {
+    "review_id": 144,
+    "product": "Air Purifier",
+    "text": "Good product overall. Minor packaging issue but product itself is great. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_7015",
+    "date": "2025-03-15",
+    "verified_purchase": true,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 145,
+    "product": "Protein Shake Mix",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Pretty good.",
+    "rating": 1,
+    "author": "Customer_1810",
+    "date": "2025-11-12",
+    "verified_purchase": true,
+    "helpful_votes": 31
+  },
+  {
+    "review_id": 146,
+    "product": "Organic Coffee",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. ",
+    "rating": 1,
+    "author": "Customer_4432",
+    "date": "2025-11-08",
+    "verified_purchase": false,
+    "helpful_votes": 39
+  },
+  {
+    "review_id": 147,
+    "product": "Smart Watch",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Will buy again.",
+    "rating": 5,
+    "author": "Customer_9417",
+    "date": "2025-07-13",
+    "verified_purchase": true,
+    "helpful_votes": 0
+  },
+  {
+    "review_id": 148,
+    "product": "Organic Coffee",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_3621",
+    "date": "2025-04-02",
+    "verified_purchase": true,
+    "helpful_votes": 21
+  },
+  {
+    "review_id": 149,
+    "product": "Organic Coffee",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_2056",
+    "date": "2025-09-10",
+    "verified_purchase": true,
+    "helpful_votes": 24
+  },
+  {
+    "review_id": 150,
+    "product": "Protein Shake Mix",
+    "text": "Overpriced for what you get. Competitors offer much better options. Pretty good.",
+    "rating": 2,
+    "author": "Customer_3863",
+    "date": "2025-06-08",
+    "verified_purchase": true,
+    "helpful_votes": 46
+  },
+  {
+    "review_id": 151,
+    "product": "Running Shoes Pro",
+    "text": "Would not recommend. Customer service was unhelpful and product quality is poor. Pretty good.",
+    "rating": 1,
+    "author": "Customer_6597",
+    "date": "2025-08-26",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 152,
+    "product": "Running Shoes Pro",
+    "text": "Mixed feelings. Some features are great, others need improvement. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_1934",
+    "date": "2025-07-03",
+    "verified_purchase": false,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 153,
+    "product": "Yoga Mat",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. Not worth it.",
+    "rating": 5,
+    "author": "Customer_4965",
+    "date": "2025-04-25",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 154,
+    "product": "Wireless Earbuds",
+    "text": "Love this wireless earbuds! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_6399",
+    "date": "2025-09-05",
+    "verified_purchase": true,
+    "helpful_votes": 47
+  },
+  {
+    "review_id": 155,
+    "product": "Air Purifier",
+    "text": "Mixed feelings. Some features are great, others need improvement. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_4897",
+    "date": "2025-02-14",
+    "verified_purchase": false,
+    "helpful_votes": 4
+  },
+  {
+    "review_id": 156,
+    "product": "Yoga Mat",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_2184",
+    "date": "2025-03-15",
+    "verified_purchase": true,
+    "helpful_votes": 14
+  },
+  {
+    "review_id": 157,
+    "product": "Protein Shake Mix",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Will buy again.",
+    "rating": 1,
+    "author": "Customer_3688",
+    "date": "2025-02-28",
+    "verified_purchase": true,
+    "helpful_votes": 49
+  },
+  {
+    "review_id": 158,
+    "product": "Smart Watch",
+    "text": "Would not recommend. Customer service was unhelpful and product quality is poor. Will buy again.",
+    "rating": 1,
+    "author": "Customer_1067",
+    "date": "2025-11-09",
+    "verified_purchase": true,
+    "helpful_votes": 23
+  },
+  {
+    "review_id": 159,
+    "product": "Wireless Earbuds",
+    "text": "Stopped working after a month. No response from support team. Not worth it.",
+    "rating": 1,
+    "author": "Customer_1231",
+    "date": "2025-02-23",
+    "verified_purchase": true,
+    "helpful_votes": 17
+  },
+  {
+    "review_id": 160,
+    "product": "Blender Pro",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. ",
+    "rating": 5,
+    "author": "Customer_6478",
+    "date": "2025-08-28",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 161,
+    "product": "Air Purifier",
+    "text": "Decent for the price. Not the best but not terrible either. ",
+    "rating": 3,
+    "author": "Customer_1903",
+    "date": "2025-02-04",
+    "verified_purchase": true,
+    "helpful_votes": 25
+  },
+  {
+    "review_id": 162,
+    "product": "Running Shoes Pro",
+    "text": "Very happy with this. It exceeded my expectations in every way. Highly recommend!",
+    "rating": 4,
+    "author": "Customer_4336",
+    "date": "2025-06-24",
+    "verified_purchase": true,
+    "helpful_votes": 8
+  },
+  {
+    "review_id": 163,
+    "product": "Protein Shake Mix",
+    "text": "Overpriced for what you get. Competitors offer much better options. Terrible quality.",
+    "rating": 2,
+    "author": "Customer_5957",
+    "date": "2025-05-03",
+    "verified_purchase": true,
+    "helpful_votes": 28
+  },
+  {
+    "review_id": 164,
+    "product": "Wireless Earbuds",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Terrible quality.",
+    "rating": 5,
+    "author": "Customer_2265",
+    "date": "2025-05-14",
+    "verified_purchase": true,
+    "helpful_votes": 42
+  },
+  {
+    "review_id": 165,
+    "product": "Yoga Mat",
+    "text": "Mixed feelings. Some features are great, others need improvement. Pretty good.",
+    "rating": 3,
+    "author": "Customer_3258",
+    "date": "2025-10-18",
+    "verified_purchase": true,
+    "helpful_votes": 39
+  },
+  {
+    "review_id": 166,
+    "product": "Yoga Mat",
+    "text": "Good yoga mat overall. Minor packaging issue but yoga mat itself is great. Highly recommend!",
+    "rating": 4,
+    "author": "Customer_5732",
+    "date": "2025-03-07",
+    "verified_purchase": true,
+    "helpful_votes": 50
+  },
+  {
+    "review_id": 167,
+    "product": "Air Purifier",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. ",
+    "rating": 1,
+    "author": "Customer_8720",
+    "date": "2025-04-15",
+    "verified_purchase": true,
+    "helpful_votes": 44
+  },
+  {
+    "review_id": 168,
+    "product": "Smart Watch",
+    "text": "Decent for the price. Not the best but not terrible either. ",
+    "rating": 3,
+    "author": "Customer_9741",
+    "date": "2025-12-09",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 169,
+    "product": "Running Shoes Pro",
+    "text": "Would not recommend. Customer service was unhelpful and running shoes pro quality is poor. ",
+    "rating": 1,
+    "author": "Customer_8196",
+    "date": "2025-11-05",
+    "verified_purchase": false,
+    "helpful_votes": 27
+  },
+  {
+    "review_id": 170,
+    "product": "Air Purifier",
+    "text": "Excellent value for money. Build quality is superb and battery life is amazing. ",
+    "rating": 5,
+    "author": "Customer_5491",
+    "date": "2025-03-26",
+    "verified_purchase": true,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 171,
+    "product": "Smart Watch",
+    "text": "Would not recommend. Customer service was unhelpful and product quality is poor. Not worth it.",
+    "rating": 1,
+    "author": "Customer_8160",
+    "date": "2025-05-03",
+    "verified_purchase": true,
+    "helpful_votes": 36
+  },
+  {
+    "review_id": 172,
+    "product": "Running Shoes Pro",
+    "text": "Overpriced for what you get. Competitors offer much better options. Pretty good.",
+    "rating": 2,
+    "author": "Customer_7077",
+    "date": "2025-07-25",
+    "verified_purchase": true,
+    "helpful_votes": 2
+  },
+  {
+    "review_id": 173,
+    "product": "Organic Coffee",
+    "text": "Good product overall. Minor packaging issue but product itself is great. Highly recommend!",
+    "rating": 4,
+    "author": "Customer_9871",
+    "date": "2025-04-15",
+    "verified_purchase": false,
+    "helpful_votes": 13
+  },
+  {
+    "review_id": 174,
+    "product": "Protein Shake Mix",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Highly recommend!",
+    "rating": 1,
+    "author": "Customer_5924",
+    "date": "2025-03-11",
+    "verified_purchase": false,
+    "helpful_votes": 5
+  },
+  {
+    "review_id": 175,
+    "product": "Yoga Mat",
+    "text": "Decent for the price. Not the best but not terrible either. Pretty good.",
+    "rating": 3,
+    "author": "Customer_8354",
+    "date": "2025-03-01",
+    "verified_purchase": true,
+    "helpful_votes": 39
+  },
+  {
+    "review_id": 176,
+    "product": "Organic Coffee",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Will buy again.",
+    "rating": 5,
+    "author": "Customer_5852",
+    "date": "2025-05-10",
+    "verified_purchase": true,
+    "helpful_votes": 49
+  },
+  {
+    "review_id": 177,
+    "product": "Organic Coffee",
+    "text": "Love this organic coffee! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_4696",
+    "date": "2025-01-28",
+    "verified_purchase": false,
+    "helpful_votes": 18
+  },
+  {
+    "review_id": 178,
+    "product": "Protein Shake Mix",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Pretty good.",
+    "rating": 1,
+    "author": "Customer_2052",
+    "date": "2025-04-25",
+    "verified_purchase": true,
+    "helpful_votes": 10
+  },
+  {
+    "review_id": 179,
+    "product": "Protein Shake Mix",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Will buy again.",
+    "rating": 5,
+    "author": "Customer_9976",
+    "date": "2025-09-27",
+    "verified_purchase": true,
+    "helpful_votes": 3
+  },
+  {
+    "review_id": 180,
+    "product": "Wireless Earbuds",
+    "text": "Stopped working after a month. No response from support team. Pretty good.",
+    "rating": 1,
+    "author": "Customer_9628",
+    "date": "2025-09-12",
+    "verified_purchase": false,
+    "helpful_votes": 26
+  },
+  {
+    "review_id": 181,
+    "product": "Air Purifier",
+    "text": "Battery dies within 2 hours. False advertising on the specs. ",
+    "rating": 1,
+    "author": "Customer_5223",
+    "date": "2025-04-21",
+    "verified_purchase": true,
+    "helpful_votes": 40
+  },
+  {
+    "review_id": 182,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Will buy again.",
+    "rating": 3,
+    "author": "Customer_4277",
+    "date": "2025-05-26",
+    "verified_purchase": false,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 183,
+    "product": "Protein Shake Mix",
+    "text": "Decent for the price. Not the best but not terrible either. Pretty good.",
+    "rating": 3,
+    "author": "Customer_9800",
+    "date": "2025-08-24",
+    "verified_purchase": true,
+    "helpful_votes": 9
+  },
+  {
+    "review_id": 184,
+    "product": "Wireless Earbuds",
+    "text": "The sizing is completely wrong. Had to return twice. Very frustrating. ",
+    "rating": 1,
+    "author": "Customer_8729",
+    "date": "2025-12-11",
+    "verified_purchase": true,
+    "helpful_votes": 13
+  },
+  {
+    "review_id": 185,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Pretty good.",
+    "rating": 3,
+    "author": "Customer_7694",
+    "date": "2025-01-25",
+    "verified_purchase": true,
+    "helpful_votes": 45
+  },
+  {
+    "review_id": 186,
+    "product": "Air Purifier",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Will buy again.",
+    "rating": 1,
+    "author": "Customer_7250",
+    "date": "2025-02-19",
+    "verified_purchase": true,
+    "helpful_votes": 24
+  },
+  {
+    "review_id": 187,
+    "product": "Wireless Earbuds",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Will buy again.",
+    "rating": 3,
+    "author": "Customer_1721",
+    "date": "2025-04-17",
+    "verified_purchase": true,
+    "helpful_votes": 41
+  },
+  {
+    "review_id": 188,
+    "product": "Organic Coffee",
+    "text": "Battery dies within 2 hours. False advertising on the specs. Pretty good.",
+    "rating": 1,
+    "author": "Customer_5688",
+    "date": "2025-11-24",
+    "verified_purchase": true,
+    "helpful_votes": 37
+  },
+  {
+    "review_id": 189,
+    "product": "Running Shoes Pro",
+    "text": "Best purchase I have made this year. Would definitely recommend to anyone. Not worth it.",
+    "rating": 5,
+    "author": "Customer_8128",
+    "date": "2025-11-03",
+    "verified_purchase": false,
+    "helpful_votes": 42
+  },
+  {
+    "review_id": 190,
+    "product": "Blender Pro",
+    "text": "Decent for the price. Not the best but not terrible either. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_6697",
+    "date": "2025-10-10",
+    "verified_purchase": true,
+    "helpful_votes": 49
+  },
+  {
+    "review_id": 191,
+    "product": "Blender Pro",
+    "text": "Mixed feelings. Some features are great, others need improvement. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_3966",
+    "date": "2025-02-14",
+    "verified_purchase": true,
+    "helpful_votes": 23
+  },
+  {
+    "review_id": 192,
+    "product": "Running Shoes Pro",
+    "text": "Very happy with this. It exceeded my expectations in every way. ",
+    "rating": 4,
+    "author": "Customer_1086",
+    "date": "2025-07-06",
+    "verified_purchase": true,
+    "helpful_votes": 6
+  },
+  {
+    "review_id": 193,
+    "product": "Smart Watch",
+    "text": "Very happy with this. It exceeded my expectations in every way. Terrible quality.",
+    "rating": 4,
+    "author": "Customer_5355",
+    "date": "2025-10-06",
+    "verified_purchase": true,
+    "helpful_votes": 10
+  },
+  {
+    "review_id": 194,
+    "product": "Air Purifier",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Terrible quality.",
+    "rating": 2,
+    "author": "Customer_1646",
+    "date": "2025-05-10",
+    "verified_purchase": true,
+    "helpful_votes": 1
+  },
+  {
+    "review_id": 195,
+    "product": "Wireless Earbuds",
+    "text": "Terrible experience. Product arrived damaged and return process is a nightmare. Not worth it.",
+    "rating": 1,
+    "author": "Customer_2396",
+    "date": "2025-05-03",
+    "verified_purchase": true,
+    "helpful_votes": 2
+  },
+  {
+    "review_id": 196,
+    "product": "Air Purifier",
+    "text": "Disappointed. Broke after 2 weeks of normal use. Cheap materials. Will buy again.",
+    "rating": 2,
+    "author": "Customer_5652",
+    "date": "2025-05-11",
+    "verified_purchase": true,
+    "helpful_votes": 17
+  },
+  {
+    "review_id": 197,
+    "product": "Protein Shake Mix",
+    "text": "Would not recommend. Customer service was unhelpful and protein shake mix quality is poor. ",
+    "rating": 1,
+    "author": "Customer_4522",
+    "date": "2025-10-15",
+    "verified_purchase": true,
+    "helpful_votes": 15
+  },
+  {
+    "review_id": 198,
+    "product": "Protein Shake Mix",
+    "text": "Love this protein shake mix! Works exactly as advertised. Great quality and fast shipping. Pretty good.",
+    "rating": 5,
+    "author": "Customer_9182",
+    "date": "2025-01-11",
+    "verified_purchase": true,
+    "helpful_votes": 45
+  },
+  {
+    "review_id": 199,
+    "product": "Organic Coffee",
+    "text": "Love this product! Works exactly as advertised. Great quality and fast shipping. Highly recommend!",
+    "rating": 5,
+    "author": "Customer_6990",
+    "date": "2025-12-12",
+    "verified_purchase": true,
+    "helpful_votes": 35
+  },
+  {
+    "review_id": 200,
+    "product": "Running Shoes Pro",
+    "text": "It is okay. Does what it says but nothing special. Average quality. Highly recommend!",
+    "rating": 3,
+    "author": "Customer_3920",
+    "date": "2025-06-09",
+    "verified_purchase": false,
+    "helpful_votes": 44
+  }
+]

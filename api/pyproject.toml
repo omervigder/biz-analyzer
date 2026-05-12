@@ -1,0 +1,52 @@
+[project]
+name = "bi-api"
+version = "0.2.0"
+description = "Multi-Agent BI Platform - API and Agent Graph (DAG-based)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "langgraph>=0.2",
+    "langchain-google-genai>=2.1",
+    "langchain-anthropic>=0.3",
+    "langchain-core>=0.3",
+    # Data science / ML
+    "mlxtend>=0.23",
+    "scipy>=1.14",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    # NLP
+    "textblob>=0.18",
+    # Web scraping
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    # HTTP / Streaming
+    "httpx>=0.27",
+    "sse-starlette>=2.1",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+scripts = [
+    "duckdb>=1.1",
+    "pyarrow>=17",
+    "requests>=2.32",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "pytest-mock>=3.14",
+    "httpx>=0.27",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

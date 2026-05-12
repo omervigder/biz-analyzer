@@ -1,0 +1,57 @@
+cubes:
+  - name: demand_grid
+    sql_table: gold.demand_grid
+
+    measures:
+      - name: total_population
+        type: sum
+        sql: population
+        description: Total population across selected tracts
+
+      - name: avg_median_income
+        type: avg
+        sql: median_income
+        description: Average median household income
+
+      - name: tract_count
+        type: count
+        description: Number of census tracts
+
+      - name: total_land_area
+        type: sum
+        sql: land_area_sqkm
+        description: Total land area in square kilometers
+
+    dimensions:
+      - name: geoid
+        type: string
+        sql: geoid
+        primary_key: true
+
+      - name: state_fips
+        type: string
+        sql: state_fips
+
+      - name: county_fips
+        type: string
+        sql: county_fips
+
+      - name: tract_fips
+        type: string
+        sql: tract_fips
+
+      - name: population
+        type: number
+        sql: population
+
+      - name: median_income
+        type: number
+        sql: median_income
+
+      - name: centroid_lat
+        type: number
+        sql: centroid_lat
+
+      - name: centroid_lon
+        type: number
+        sql: centroid_lon

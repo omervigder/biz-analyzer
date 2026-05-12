@@ -1,0 +1,26 @@
+cubes:
+  - name: products
+    sql_table: gold.product_dim
+
+    measures:
+      - name: product_count
+        type: count
+        description: Total number of unique products
+
+    dimensions:
+      - name: product_id
+        type: number
+        sql: product_id
+        primary_key: true
+
+      - name: product_name
+        type: string
+        sql: product_name
+
+      - name: department
+        type: string
+        sql: department
+
+      - name: aisle
+        type: string
+        sql: aisle

@@ -1,0 +1,64 @@
+cubes:
+  - name: transactions
+    sql_table: gold.basket_facts
+
+    measures:
+      - name: basket_count
+        type: count_distinct
+        sql: order_id
+        description: Total number of unique baskets/orders
+
+      - name: units_sold
+        type: count
+        sql: product_id
+        description: Total product units sold across all orders
+
+      - name: revenue
+        type: count
+        sql: order_id
+        description: Proxy revenue (unit count per order, no price data in demo)
+
+      - name: reorder_rate
+        type: number
+        sql: "CAST(SUM(CASE WHEN {CUBE}.reordered = 1 THEN 1 ELSE 0 END) AS DOUBLE) / NULLIF(COUNT(*), 0)"
+        description: Fraction of items that are reorders
+
+      - name: avg_basket_size
+        type: number
+        sql: "CAST(COUNT(*) AS DOUBLE) / NULLIF(COUNT(DISTINCT {CUBE}.order_id), 0)"
+        description: Average number of items per basket
+
+    dimensions:
+      - name: order_id
+        type: number
+        sql: order_id
+        primary_key: true
+
+      - name: user_id
+        type: number
+        sql: user_id
+
+      - name: product_id
+        type: number
+        sql: product_id
+
+      - name: product_name
+        type: string
+        sql: product_name
+
+      - name: department
+        type: string
+        sql: department
+
+      - name: aisle
+        type: string
+        sql: aisle
+
+      - name: order_dow
+        type: number
+        sql: order_dow
+        description: Day of week (0=Sunday)
+
+      - name: order_hour_of_day
+        type: number
+        sql: order_hour_of_day

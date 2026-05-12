@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BI Intelligence Platform — Agent Workflow</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <style>
+        :root {
+            --bg-primary: #0a0a0f;
+            --bg-secondary: #111118;
+            --bg-card: #16161e;
+            --bg-agent: #1a1a24;
+            --border: #252530;
+            --border-active: #6366f1;
+            --text-primary: #f0f0f5;
+            --text-secondary: #a0a0b0;
+            --text-muted: #55556a;
+            --accent: #6366f1;
+            --accent-glow: rgba(99,102,241,0.12);
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --blue: #3b82f6;
+            --purple: #a78bfa;
+            --cyan: #06b6d4;
+            --orange: #f97316;
+            --pink: #ec4899;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', monospace;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Header */
+        header {
+            padding: 10px 20px;
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header h1 { font-size: 13px; font-weight: 600; color: var(--accent); letter-spacing: 0.5px; }
+        header .status { font-size: 10px; color: var(--text-muted); display: flex; gap: 14px; align-items: center; }
+        header .dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; margin-right: 4px; }
+        header .dot.on { background: var(--success); box-shadow: 0 0 6px var(--success); }
+        header .dot.off { background: var(--danger); }
+
+        /* Main layout */
+        .main { flex: 1; display: flex; overflow: hidden; }
+
+        /* Left panel: Input + Results */
+        .left-panel {
+            width: 380px;
+            min-width: 380px;
+            display: flex;
+            flex-direction: column;
+            border-right: 1px solid var(--border);
+            background: var(--bg-secondary);
+        }
+        .input-section {
+            padding: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        .input-section textarea {
+            width: 100%;
+            height: 70px;
+            padding: 10px 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: inherit;
+            font-size: 12px;
+            resize: none;
+            outline: none;
+        }
+        .input-section textarea:focus { border-color: var(--accent); }
+        .input-section textarea::placeholder { color: var(--text-muted); }
+        .input-section button {
+            margin-top: 8px;
+            width: 100%;
+            padding: 10px;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .input-section button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+        /* Results panel */
+        .results-panel {
+            flex: 1;
+            overflow-y: auto;
+            padding: 16px;
+        }
+        .results-panel::-webkit-scrollbar { width: 4px; }
+        .results-panel::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+        .result-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+        .result-card h3 { font-size: 13px; font-weight: 600; color: var(--accent); margin-bottom: 8px; }
+        .result-card p { font-size: 11px; color: var(--text-secondary); line-height: 1.5; }
+        .result-card .evidence { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); }
+        .result-card .evidence-item { font-size: 10px; color: var(--text-muted); padding: 4px 0; }
+        .result-card .evidence-item .src { color: var(--cyan); }
+
+        /* Right panel: Agent Workflow */
+        .right-panel {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Workflow header */
+        .workflow-header {
+            padding: 10px 20px;
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+            font-size: 11px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .workflow-header .label { font-weight: 600; color: var(--text-secondary); }
+        .workflow-header .step-counter { margin-left: auto; color: var(--accent); }
+
+        /* Agent flow */
+        .agent-flow {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+        }
+        .agent-flow::-webkit-scrollbar { width: 4px; }
+        .agent-flow::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+        /* Agent node */
+        .agent-node {
+            position: relative;
+            margin-bottom: 4px;
+            padding-left: 40px;
+        }
+        .agent-node::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 30px;
+            bottom: -4px;
+            width: 2px;
+            background: var(--border);
+        }
+        .agent-node:last-child::before { display: none; }
+        .agent-node.active::before { background: var(--accent); box-shadow: 0 0 6px var(--accent-glow); }
+
+        .agent-icon {
+            position: absolute;
+            left: 4px;
+            top: 8px;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 700;
+            border: 2px solid var(--border);
+            background: var(--bg-primary);
+        }
+        .agent-node.active .agent-icon { border-color: var(--accent); box-shadow: 0 0 10px var(--accent-glow); }
+        .agent-node.done .agent-icon { border-color: var(--success); background: rgba(16,185,129,0.1); color: var(--success); }
+        .agent-node.error .agent-icon { border-color: var(--danger); background: rgba(239,68,68,0.1); color: var(--danger); }
+
+        .agent-icon.orchestrator { color: var(--accent); }
+        .agent-icon.router { color: var(--cyan); }
+        .agent-icon.data_engineer { color: var(--blue); }
+        .agent-icon.data_scientist { color: var(--purple); }
+        .agent-icon.product_analyst { color: var(--orange); }
+        .agent-icon.strategy_consultant { color: var(--pink); }
+        .agent-icon.deep_research { color: var(--cyan); }
+        .agent-icon.narrator { color: var(--success); }
+        .agent-icon.bottom_line { color: var(--warning); }
+        .agent-icon.error_terminal { color: var(--danger); }
+
+        .agent-content {
+            background: var(--bg-agent);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px 14px;
+            margin-bottom: 8px;
+            transition: border-color 0.3s;
+        }
+        .agent-node.active .agent-content { border-color: var(--accent); background: rgba(99,102,241,0.03); }
+        .agent-node.done .agent-content { border-color: rgba(16,185,129,0.3); }
+        .agent-node.error .agent-content { border-color: rgba(239,68,68,0.3); }
+
+        .agent-name {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .agent-name .badge {
+            font-size: 9px;
+            padding: 1px 5px;
+            border-radius: 3px;
+            font-weight: 500;
+            letter-spacing: 0;
+            text-transform: none;
+        }
+        .badge.running { background: rgba(99,102,241,0.15); color: var(--accent); }
+        .badge.done { background: rgba(16,185,129,0.15); color: var(--success); }
+        .badge.error { background: rgba(239,68,68,0.15); color: var(--danger); }
+        .badge.partial { background: rgba(245,158,11,0.15); color: var(--warning); }
+
+        .agent-message {
+            font-size: 11px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+            margin-top: 4px;
+        }
+
+        /* Thought process details */
+        .agent-details {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px solid var(--border);
+        }
+        .detail-row {
+            display: flex;
+            gap: 8px;
+            padding: 3px 0;
+            font-size: 10px;
+        }
+        .detail-row .key {
+            color: var(--text-muted);
+            min-width: 70px;
+            flex-shrink: 0;
+        }
+        .detail-row .val { color: var(--text-secondary); word-break: break-word; }
+        .detail-row .val.highlight { color: var(--accent); }
+        .detail-row .val.success { color: var(--success); }
+        .detail-row .val.error { color: var(--danger); }
+
+        /* Data flow arrow */
+        .data-flow {
+            margin: 2px 0 2px 40px;
+            padding: 4px 10px;
+            font-size: 9px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .data-flow .arrow { color: var(--accent); font-size: 12px; }
+        .data-flow .payload { color: var(--cyan); font-family: inherit; }
+
+        /* Spinner */
+        .spinner {
+            width: 10px; height: 10px;
+            border: 1.5px solid var(--border);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 0.6s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* Charts */
+        .chart-section {
+            margin-top: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 12px;
+        }
+        .chart-section canvas { max-height: 180px; }
+
+        /* Empty state */
+        .empty-state {
+            flex: 1; display: flex; flex-direction: column;
+            align-items: center; justify-content: center; padding: 30px;
+            color: var(--text-muted); text-align: center;
+        }
+        .empty-state h2 { font-size: 14px; font-weight: 400; margin-bottom: 8px; color: var(--text-secondary); }
+        .empty-state p { font-size: 11px; max-width: 300px; line-height: 1.5; }
+        .suggestions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; justify-content: center; }
+        .suggestions button {
+            padding: 5px 10px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            color: var(--text-muted);
+            font-family: inherit;
+            font-size: 10px;
+            cursor: pointer;
+        }
+        .suggestions button:hover { border-color: var(--accent); color: var(--text-primary); }
+
+        /* Timing */
+        .timing { font-size: 9px; color: var(--text-muted); margin-top: 4px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>◆ BI MULTI-AGENT PLATFORM</h1>
+        <div class="status">
+            <span><span class="dot" id="api-dot"></span><span id="api-label">...</span></span>
+            <span>Gemini 2.5 Flash</span>
+            <span id="timer"></span>
+        </div>
+    </header>
+
+    <div class="main">
+        <!-- Left: Input + Final Results -->
+        <div class="left-panel">
+            <div class="input-section">
+                <textarea id="input" placeholder="Ask a business intelligence question...&#10;&#10;Examples:&#10;• What products are bought together?&#10;• Where should we open a new store?&#10;• What if inflation hits 15%?"></textarea>
+                <button id="send" onclick="send()">▶ Run Pipeline</button>
+            </div>
+            <div class="results-panel" id="results">
+                <div class="empty-state">
+                    <h2>Waiting for query...</h2>
+                    <p>Results will appear here after the agent pipeline completes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Agent Workflow Visualization -->
+        <div class="right-panel">
+            <div class="workflow-header">
+                <span class="label">AGENT WORKFLOW</span>
+                <span id="workflow-status">Idle</span>
+                <span class="step-counter" id="step-counter"></span>
+            </div>
+            <div class="agent-flow" id="agent-flow">
+                <div class="empty-state">
+                    <h2>Agent thought process</h2>
+                    <p>Submit a question to see how the orchestrator breaks it down, routes to specialized agents, and synthesizes the final answer.</p>
+                    <div class="suggestions">
+                        <button onclick="askQ(this)">What products are bought together?</button>
+                        <button onclick="askQ(this)">Where to open a new store?</button>
+                        <button onclick="askQ(this)">Competitor trends in grocery</button>
+                        <button onclick="askQ(this)">What if inflation hits 15%?</button>
+                        <button onclick="askQ(this)">Forecast demand next 90 days</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    const API = 'http://localhost:8000';
+    const flow = document.getElementById('agent-flow');
+    const results = document.getElementById('results');
+    const input = document.getElementById('input');
+    const sendBtn = document.getElementById('send');
+    let streaming = false;
+    let startTime = 0;
+    let timerInterval = null;
+
+    // Health check
+    async function checkHealth() {
+        try {
+            const r = await fetch(`${API}/health`);
+            const d = await r.json();
+            document.getElementById('api-dot').className = 'dot ' + (d.graph_ready ? 'on' : 'off');
+            document.getElementById('api-label').textContent = d.graph_ready ? 'Online' : 'Offline';
+        } catch {
+            document.getElementById('api-dot').className = 'dot off';
+            document.getElementById('api-label').textContent = 'Offline';
+        }
+    }
+    checkHealth(); setInterval(checkHealth, 30000);
+
+    function askQ(btn) { input.value = btn.textContent; send(); }
+    input.addEventListener('keydown', e => { if ((e.metaKey || e.ctrlKey) && e.key === 'Enter' && !streaming) send(); });
+
+    const AGENT_ICONS = {
+        orchestrator: 'O', router: 'R', data_engineer: 'DE', data_scientist: 'DS',
+        product_analyst: 'PA', strategy_consultant: 'SC', deep_research: 'DR',
+        narrator: 'N', bottom_line: 'BL', error_terminal: '!', system: '?'
+    };
+    const AGENT_LABELS = {
+        orchestrator: 'ORCHESTRATOR', router: 'ROUTER', data_engineer: 'DATA ENGINEER',
+        data_scientist: 'DATA SCIENTIST', product_analyst: 'PRODUCT ANALYST',
+        strategy_consultant: 'STRATEGY CONSULTANT', deep_research: 'DEEP RESEARCH',
+        narrator: 'NARRATOR', bottom_line: 'BOTTOM LINE', error_terminal: 'ERROR HANDLER'
+    };
+
+    async function send() {
+        const message = input.value.trim();
+        if (!message || streaming) return;
+
+        streaming = true;
+        sendBtn.disabled = true;
+        startTime = Date.now();
+        timerInterval = setInterval(updateTimer, 100);
+        document.getElementById('workflow-status').textContent = 'Running...';
+        document.getElementById('step-counter').textContent = '';
+
+        // Clear panels
+        flow.innerHTML = '';
+        results.innerHTML = '<div class="empty-state"><h2><span class="spinner"></span> Processing...</h2><p>Watch the agent workflow on the right →</p></div>';
+
+        // Add the user query as the first node
+        addAgentNode('user', 'USER QUERY', message, 'done', {query: message});
+
+        try {
+            const res = await fetch(`${API}/api/chat`, { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({message}) });
+            const { session_id } = await res.json();
+            const es = new EventSource(`${API}/api/stream/${session_id}`);
+
+            let stepCount = 0;
+            let lastResult = null;
+
+            es.addEventListener('node_event', e => {
+                const ev = JSON.parse(e.data);
+                stepCount++;
+                document.getElementById('step-counter').textContent = `Step ${stepCount}`;
+                handleNodeEvent(ev);
+                scrollFlow();
+            });
+
+            es.addEventListener('result', e => {
+                lastResult = JSON.parse(e.data);
+            });
+
+            es.addEventListener('error', e => {
+                let msg = 'Error'; try { msg = JSON.parse(e.data).message; } catch {}
+                addAgentNode('error_terminal', 'ERROR', msg, 'error', {});
+                done(es, lastResult);
+            });
+
+            es.addEventListener('done', () => done(es, lastResult));
+            es.onerror = () => done(es, lastResult);
+
+        } catch (err) {
+            addAgentNode('error_terminal', 'CONNECTION ERROR', err.message, 'error', {});
+            done(null, null);
+        }
+    }
+
+    function done(es, result) {
+        if (es) es.close();
+        streaming = false;
+        sendBtn.disabled = false;
+        clearInterval(timerInterval);
+        document.getElementById('workflow-status').textContent = `Done (${((Date.now()-startTime)/1000).toFixed(1)}s)`;
+        if (result) renderResults(result);
+    }
+
+    function updateTimer() {
+        document.getElementById('timer').textContent = ((Date.now()-startTime)/1000).toFixed(1) + 's';
+    }
+
+    function handleNodeEvent(ev) {
+        const node = ev.node;
+        const status = ev.status;
+        const msg = ev.message || '';
+        const data = ev.data || {};
+
+        // Determine badge status
+        let badge = status;
+        if (status === 'start') badge = 'running';
+        else if (status === 'complete') badge = 'done';
+        else if (status === 'progress') badge = 'running';
+
+        // Check if this node already exists and update it
+        const existingId = `node-${node}-${status === 'start' ? 'current' : 'update'}`;
+        const existing = document.getElementById(`node-${node}-current`);
+
+        if (status === 'start') {
+            addAgentNode(node, AGENT_LABELS[node] || node.toUpperCase(), msg, 'active', data);
+        } else if (existing) {
+            // Update existing node
+            updateAgentNode(existing, status, msg, data);
+        } else {
+            // Add new entry (e.g., progress events from router)
+            if (status === 'progress') {
+                addDataFlow(node, msg, data);
+            } else {
+                addAgentNode(node, AGENT_LABELS[node] || node.toUpperCase(), msg, badge === 'done' ? 'done' : badge === 'error' ? 'error' : '', data);
+            }
+        }
+    }
+
+    function addAgentNode(node, label, message, stateClass, data) {
+        const div = document.createElement('div');
+        div.className = `agent-node ${stateClass}`;
+        div.id = `node-${node}-current`;
+
+        const icon = AGENT_ICONS[node] || '?';
+        const badgeClass = stateClass === 'active' ? 'running' : stateClass;
+        const badgeText = stateClass === 'active' ? 'running' : stateClass === 'done' ? 'done' : stateClass === 'error' ? 'error' : '';
+
+        let detailsHtml = '';
+        if (data && Object.keys(data).length > 0) {
+            detailsHtml = '<div class="agent-details">';
+            for (const [k, v] of Object.entries(data)) {
+                if (v === null || v === undefined) continue;
+                const valStr = typeof v === 'object' ? JSON.stringify(v) : String(v);
+                const valClass = k === 'intent' || k === 'step_id' ? 'highlight' : k === 'error' ? 'error' : '';
+                detailsHtml += `<div class="detail-row"><span class="key">${k}:</span><span class="val ${valClass}">${esc(valStr.slice(0,200))}</span></div>`;
+            }
+            detailsHtml += '</div>';
+        }
+
+        div.innerHTML = `
+            <div class="agent-icon ${node}">${icon}</div>
+            <div class="agent-content">
+                <div class="agent-name">
+                    ${label}
+                    ${badgeText ? `<span class="badge ${badgeClass}">${badgeText}</span>` : ''}
+                </div>
+                <div class="agent-message">${esc(message)}</div>
+                ${detailsHtml}
+                <div class="timing">${((Date.now()-startTime)/1000).toFixed(1)}s</div>
+            </div>
+        `;
+
+        flow.appendChild(div);
+    }
+
+    function updateAgentNode(existing, status, message, data) {
+        const stateClass = status === 'complete' ? 'done' : status === 'error' ? 'error' : '';
+        existing.className = `agent-node ${stateClass}`;
+
+        // Update badge
+        const badge = existing.querySelector('.badge');
+        if (badge) {
+            badge.className = `badge ${stateClass || 'done'}`;
+            badge.textContent = status === 'complete' ? 'done' : status;
+        }
+
+        // Update message
+        const msgEl = existing.querySelector('.agent-message');
+        if (msgEl) msgEl.textContent = message;
+
+        // Add/update details
+        if (data && Object.keys(data).length > 0) {
+            let details = existing.querySelector('.agent-details');
+            if (!details) {
+                details = document.createElement('div');
+                details.className = 'agent-details';
+                existing.querySelector('.agent-content').appendChild(details);
+            }
+            for (const [k, v] of Object.entries(data)) {
+                if (v === null || v === undefined) continue;
+                const valStr = typeof v === 'object' ? JSON.stringify(v) : String(v);
+                const valClass = k === 'intent' || k === 'confidence' ? 'highlight' : k === 'artifact_id' ? 'success' : '';
+                details.innerHTML += `<div class="detail-row"><span class="key">${k}:</span><span class="val ${valClass}">${esc(valStr.slice(0,200))}</span></div>`;
+            }
+        }
+
+        // Update timing
+        const timing = existing.querySelector('.timing');
+        if (timing) timing.textContent = ((Date.now()-startTime)/1000).toFixed(1) + 's';
+    }
+
+    function addDataFlow(node, message, data) {
+        const div = document.createElement('div');
+        div.className = 'data-flow';
+        const target = data.agent ? `→ ${(AGENT_LABELS[data.agent] || data.agent).toLowerCase()}` : '';
+        const payload = data.tool ? `[${data.tool}]` : '';
+        div.innerHTML = `<span class="arrow">↓</span> <span>${esc(message.slice(0,60))}</span> <span class="payload">${payload}</span>`;
+        flow.appendChild(div);
+    }
+
+    function renderResults(result) {
+        let html = '';
+
+        if (result.summary) {
+            html += `<div class="result-card"><h3>Summary</h3><p>${esc(result.summary)}</p></div>`;
+        }
+
+        if (result.insight_cards) {
+            for (const card of result.insight_cards) {
+                const conf = card.xai?.confidence || 0;
+                html += `<div class="result-card">
+                    <h3>${esc(card.title)}</h3>
+                    <p>${esc(card.summary)}</p>
+                    <div class="evidence">
+                        <div class="evidence-item"><span class="key">Model:</span> ${esc(card.xai?.model || 'N/A')}</div>
+                        <div class="evidence-item"><span class="key">Confidence:</span> ${(conf*100).toFixed(0)}%</div>
+                        ${(card.xai?.provenance || []).map(s => `<div class="evidence-item"><span class="src">↳ ${esc(s)}</span></div>`).join('')}
+                    </div>
+                </div>`;
+
+                // Chart for market basket
+                if (card.data?.results?.length > 0 && card.card_type !== 'error' && card.card_type !== 'conversational') {
+                    const chartId = 'chart-' + Date.now();
+                    html += `<div class="chart-section"><canvas id="${chartId}"></canvas></div>`;
+                    setTimeout(() => buildChart(chartId, card), 50);
+                }
+            }
+        }
+
+        if (!html) html = '<div class="empty-state"><p>No results</p></div>';
+        results.innerHTML = html;
+    }
+
+    function buildChart(id, card) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const data = card.data?.results || [];
+        if (!data.length) return;
+
+        let labels, values, label;
+        if (card.card_type === 'market_basket') {
+            labels = data.slice(0,8).map(r => (r.antecedents||[]).join('+'));
+            values = data.slice(0,8).map(r => r.lift || 0);
+            label = 'Lift (x)';
+        } else if (card.card_type === 'huff_gravity') {
+            labels = data.slice(0,8).map(r => r.location || '?');
+            values = data.slice(0,8).map(r => r.demand_score || 0);
+            label = 'Demand Score';
+        } else {
+            labels = data.slice(0,8).map((r,i) => r.name || r.keyword || r.label || `#${i+1}`);
+            values = data.slice(0,8).map(r => r.value || r.score || r.lift || 0);
+            label = 'Score';
+        }
+
+        new Chart(el, {
+            type: 'bar',
+            data: { labels, datasets: [{ label, data: values, backgroundColor: 'rgba(99,102,241,0.7)', borderRadius: 3 }] },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                plugins: { legend: { display: false } },
+                scales: {
+                    x: { grid: { color: 'rgba(37,37,48,0.8)' }, ticks: { color: '#55556a', font: { size: 9 } } },
+                    y: { grid: { display: false }, ticks: { color: '#a0a0b0', font: { size: 9, family: 'SF Mono, monospace' } } }
+                }
+            }
+        });
+    }
+
+    function scrollFlow() { flow.scrollTop = flow.scrollHeight; }
+    function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+    </script>
+</body>
+</html>

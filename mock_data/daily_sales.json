@@ -1,0 +1,2557 @@
+[
+  {
+    "date": "2025-01-01",
+    "value": 1188.47,
+    "units_sold": 79.0,
+    "revenue": 14855.91,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-02",
+    "value": 1186.67,
+    "units_sold": 79.0,
+    "revenue": 14833.35,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-03",
+    "value": 1392.09,
+    "units_sold": 93.0,
+    "revenue": 17401.18,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-01-04",
+    "value": 1457.66,
+    "units_sold": 97.0,
+    "revenue": 18220.73,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-01-05",
+    "value": 1191.79,
+    "units_sold": 79.0,
+    "revenue": 14897.41,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-06",
+    "value": 1082.71,
+    "units_sold": 72.0,
+    "revenue": 13533.9,
+    "order_count": 43.0
+  },
+  {
+    "date": "2025-01-07",
+    "value": 1169.59,
+    "units_sold": 78.0,
+    "revenue": 14619.82,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-08",
+    "value": 1182.11,
+    "units_sold": 79.0,
+    "revenue": 14776.41,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-09",
+    "value": 1186.64,
+    "units_sold": 79.0,
+    "revenue": 14833.04,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-10",
+    "value": 1413.77,
+    "units_sold": 94.0,
+    "revenue": 17672.13,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-01-11",
+    "value": 1423.58,
+    "units_sold": 95.0,
+    "revenue": 17794.8,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-01-12",
+    "value": 1298.58,
+    "units_sold": 87.0,
+    "revenue": 16232.31,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-01-13",
+    "value": 1258.53,
+    "units_sold": 84.0,
+    "revenue": 15731.64,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-01-14",
+    "value": 1155.34,
+    "units_sold": 77.0,
+    "revenue": 14441.76,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-01-15",
+    "value": 1147.93,
+    "units_sold": 77.0,
+    "revenue": 14349.18,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-01-16",
+    "value": 1126.33,
+    "units_sold": 75.0,
+    "revenue": 14079.09,
+    "order_count": 45.0
+  },
+  {
+    "date": "2025-01-17",
+    "value": 1427.71,
+    "units_sold": 95.0,
+    "revenue": 17846.34,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-01-18",
+    "value": 1513.39,
+    "units_sold": 101.0,
+    "revenue": 18917.33,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-01-19",
+    "value": 1212.33,
+    "units_sold": 81.0,
+    "revenue": 15154.16,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-20",
+    "value": 1200.99,
+    "units_sold": 80.0,
+    "revenue": 15012.43,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-21",
+    "value": 1192.54,
+    "units_sold": 80.0,
+    "revenue": 14906.78,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-22",
+    "value": 1094.22,
+    "units_sold": 73.0,
+    "revenue": 13677.7,
+    "order_count": 44.0
+  },
+  {
+    "date": "2025-01-23",
+    "value": 1186.02,
+    "units_sold": 79.0,
+    "revenue": 14825.22,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-24",
+    "value": 1450.73,
+    "units_sold": 97.0,
+    "revenue": 18134.11,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-01-25",
+    "value": 1481.87,
+    "units_sold": 99.0,
+    "revenue": 18523.4,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-01-26",
+    "value": 1193.25,
+    "units_sold": 80.0,
+    "revenue": 14915.62,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-01-27",
+    "value": 1243.13,
+    "units_sold": 83.0,
+    "revenue": 15539.1,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-01-28",
+    "value": 1173.36,
+    "units_sold": 78.0,
+    "revenue": 14666.96,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-01-29",
+    "value": 1276.59,
+    "units_sold": 85.0,
+    "revenue": 15957.33,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-01-30",
+    "value": 1125.44,
+    "units_sold": 75.0,
+    "revenue": 14068.03,
+    "order_count": 45.0
+  },
+  {
+    "date": "2025-01-31",
+    "value": 1460.46,
+    "units_sold": 97.0,
+    "revenue": 18255.75,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-02-01",
+    "value": 1294.34,
+    "units_sold": 86.0,
+    "revenue": 16179.23,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-02-02",
+    "value": 1006.4,
+    "units_sold": 67.0,
+    "revenue": 12580.05,
+    "order_count": 40.0
+  },
+  {
+    "date": "2025-02-03",
+    "value": 1167.95,
+    "units_sold": 78.0,
+    "revenue": 14599.36,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-02-04",
+    "value": 1083.74,
+    "units_sold": 72.0,
+    "revenue": 13546.69,
+    "order_count": 43.0
+  },
+  {
+    "date": "2025-02-05",
+    "value": 1287.58,
+    "units_sold": 86.0,
+    "revenue": 16094.76,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-02-06",
+    "value": 1271.14,
+    "units_sold": 85.0,
+    "revenue": 15889.27,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-02-07",
+    "value": 1320.97,
+    "units_sold": 88.0,
+    "revenue": 16512.18,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-02-08",
+    "value": 1486.79,
+    "units_sold": 99.0,
+    "revenue": 18584.86,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-02-09",
+    "value": 1139.32,
+    "units_sold": 76.0,
+    "revenue": 14241.55,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-02-10",
+    "value": 1213.1,
+    "units_sold": 81.0,
+    "revenue": 15163.76,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-02-11",
+    "value": 1136.99,
+    "units_sold": 76.0,
+    "revenue": 14212.35,
+    "order_count": 45.0
+  },
+  {
+    "date": "2025-02-12",
+    "value": 1230.15,
+    "units_sold": 82.0,
+    "revenue": 15376.92,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-02-13",
+    "value": 1286.99,
+    "units_sold": 86.0,
+    "revenue": 16087.39,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-02-14",
+    "value": 1473.07,
+    "units_sold": 98.0,
+    "revenue": 18413.41,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-02-15",
+    "value": 435.147,
+    "units_sold": 242.5,
+    "revenue": 18131.14,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-02-16",
+    "value": 1275.0,
+    "units_sold": 85.0,
+    "revenue": 15937.45,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-02-17",
+    "value": 1261.78,
+    "units_sold": 84.0,
+    "revenue": 15772.24,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-02-18",
+    "value": 1113.84,
+    "units_sold": 74.0,
+    "revenue": 13923.01,
+    "order_count": 45.0
+  },
+  {
+    "date": "2025-02-19",
+    "value": 1167.11,
+    "units_sold": 78.0,
+    "revenue": 14588.88,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-02-20",
+    "value": 1187.4,
+    "units_sold": 79.0,
+    "revenue": 14842.53,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-02-21",
+    "value": 1465.45,
+    "units_sold": 98.0,
+    "revenue": 18318.08,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-02-22",
+    "value": 1405.99,
+    "units_sold": 94.0,
+    "revenue": 17574.88,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-02-23",
+    "value": 1413.36,
+    "units_sold": 94.0,
+    "revenue": 17667.0,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-02-24",
+    "value": 1161.46,
+    "units_sold": 77.0,
+    "revenue": 14518.21,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-02-25",
+    "value": 1079.59,
+    "units_sold": 72.0,
+    "revenue": 13494.88,
+    "order_count": 43.0
+  },
+  {
+    "date": "2025-02-26",
+    "value": 1289.48,
+    "units_sold": 86.0,
+    "revenue": 16118.47,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-02-27",
+    "value": 1342.25,
+    "units_sold": 89.0,
+    "revenue": 16778.1,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-02-28",
+    "value": 1469.46,
+    "units_sold": 98.0,
+    "revenue": 18368.19,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-03-01",
+    "value": 1496.37,
+    "units_sold": 100.0,
+    "revenue": 18704.57,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-03-02",
+    "value": 1344.11,
+    "units_sold": 90.0,
+    "revenue": 16801.34,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-03-03",
+    "value": 1222.98,
+    "units_sold": 82.0,
+    "revenue": 15287.22,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-03-04",
+    "value": 1057.16,
+    "units_sold": 70.0,
+    "revenue": 13214.54,
+    "order_count": 42.0
+  },
+  {
+    "date": "2025-03-05",
+    "value": 1188.93,
+    "units_sold": 79.0,
+    "revenue": 14861.67,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-03-06",
+    "value": 1308.23,
+    "units_sold": 87.0,
+    "revenue": 16352.9,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-03-07",
+    "value": 1317.01,
+    "units_sold": 88.0,
+    "revenue": 16462.57,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-03-08",
+    "value": 1435.68,
+    "units_sold": 96.0,
+    "revenue": 17946.03,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-03-09",
+    "value": 1253.76,
+    "units_sold": 84.0,
+    "revenue": 15671.99,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-03-10",
+    "value": 1208.75,
+    "units_sold": 81.0,
+    "revenue": 15109.41,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-03-11",
+    "value": 1232.39,
+    "units_sold": 82.0,
+    "revenue": 15404.88,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-03-12",
+    "value": 1281.46,
+    "units_sold": 85.0,
+    "revenue": 16018.28,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-03-13",
+    "value": 1421.21,
+    "units_sold": 95.0,
+    "revenue": 17765.16,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-03-14",
+    "value": 1485.6,
+    "units_sold": 99.0,
+    "revenue": 18569.97,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-03-15",
+    "value": 1387.75,
+    "units_sold": 93.0,
+    "revenue": 17346.85,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-03-16",
+    "value": 1192.06,
+    "units_sold": 79.0,
+    "revenue": 14900.7,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-03-17",
+    "value": 1170.97,
+    "units_sold": 78.0,
+    "revenue": 14637.17,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-03-18",
+    "value": 1254.18,
+    "units_sold": 84.0,
+    "revenue": 15677.27,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-03-19",
+    "value": 1193.15,
+    "units_sold": 80.0,
+    "revenue": 14914.42,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-03-20",
+    "value": 1233.38,
+    "units_sold": 82.0,
+    "revenue": 15417.24,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-03-21",
+    "value": 1499.44,
+    "units_sold": 100.0,
+    "revenue": 18743.05,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-03-22",
+    "value": 1382.12,
+    "units_sold": 92.0,
+    "revenue": 17276.54,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-03-23",
+    "value": 1217.01,
+    "units_sold": 81.0,
+    "revenue": 15212.59,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-03-24",
+    "value": 1093.7,
+    "units_sold": 73.0,
+    "revenue": 13671.21,
+    "order_count": 44.0
+  },
+  {
+    "date": "2025-03-25",
+    "value": 1094.9,
+    "units_sold": 73.0,
+    "revenue": 13686.27,
+    "order_count": 44.0
+  },
+  {
+    "date": "2025-03-26",
+    "value": 1196.58,
+    "units_sold": 80.0,
+    "revenue": 14957.26,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-03-27",
+    "value": 1275.76,
+    "units_sold": 85.0,
+    "revenue": 15947.01,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-03-28",
+    "value": 1538.48,
+    "units_sold": 103.0,
+    "revenue": 19230.99,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-03-29",
+    "value": 1442.02,
+    "units_sold": 96.0,
+    "revenue": 18025.28,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-03-30",
+    "value": 1264.91,
+    "units_sold": 84.0,
+    "revenue": 15811.36,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-03-31",
+    "value": 1257.94,
+    "units_sold": 84.0,
+    "revenue": 15724.22,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-04-01",
+    "value": 1271.78,
+    "units_sold": 85.0,
+    "revenue": 15897.24,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-04-02",
+    "value": 1316.97,
+    "units_sold": 88.0,
+    "revenue": 16462.11,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-04-03",
+    "value": 1267.9,
+    "units_sold": 85.0,
+    "revenue": 15848.69,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-04-04",
+    "value": 1365.62,
+    "units_sold": 91.0,
+    "revenue": 17070.31,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-04-05",
+    "value": 1519.27,
+    "units_sold": 101.0,
+    "revenue": 18990.89,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-04-06",
+    "value": 1277.98,
+    "units_sold": 85.0,
+    "revenue": 15974.8,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-04-07",
+    "value": 1346.16,
+    "units_sold": 90.0,
+    "revenue": 16826.94,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-04-08",
+    "value": 1186.11,
+    "units_sold": 79.0,
+    "revenue": 14826.34,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-04-09",
+    "value": 1405.25,
+    "units_sold": 94.0,
+    "revenue": 17565.6,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-04-10",
+    "value": 1220.79,
+    "units_sold": 81.0,
+    "revenue": 15259.87,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-04-11",
+    "value": 1577.44,
+    "units_sold": 105.0,
+    "revenue": 19718.06,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-04-12",
+    "value": 1459.71,
+    "units_sold": 97.0,
+    "revenue": 18246.37,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-04-13",
+    "value": 1209.7,
+    "units_sold": 81.0,
+    "revenue": 15121.23,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-04-14",
+    "value": 1161.22,
+    "units_sold": 77.0,
+    "revenue": 14515.3,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-04-15",
+    "value": 1179.92,
+    "units_sold": 79.0,
+    "revenue": 14748.97,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-04-16",
+    "value": 1366.37,
+    "units_sold": 91.0,
+    "revenue": 17079.57,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-04-17",
+    "value": 1318.31,
+    "units_sold": 88.0,
+    "revenue": 16478.87,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-04-18",
+    "value": 1508.61,
+    "units_sold": 101.0,
+    "revenue": 18857.63,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-04-19",
+    "value": 1263.93,
+    "units_sold": 84.0,
+    "revenue": 15799.13,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-04-20",
+    "value": 1311.38,
+    "units_sold": 87.0,
+    "revenue": 16392.21,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-04-21",
+    "value": 1299.47,
+    "units_sold": 87.0,
+    "revenue": 16243.35,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-04-22",
+    "value": 1151.51,
+    "units_sold": 77.0,
+    "revenue": 14393.82,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-04-23",
+    "value": 1205.81,
+    "units_sold": 80.0,
+    "revenue": 15072.62,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-04-24",
+    "value": 1256.32,
+    "units_sold": 84.0,
+    "revenue": 15703.94,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-04-25",
+    "value": 1594.99,
+    "units_sold": 106.0,
+    "revenue": 19937.38,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-04-26",
+    "value": 1373.09,
+    "units_sold": 92.0,
+    "revenue": 17163.65,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-04-27",
+    "value": 1223.78,
+    "units_sold": 82.0,
+    "revenue": 15297.19,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-04-28",
+    "value": 1367.44,
+    "units_sold": 91.0,
+    "revenue": 17093.03,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-04-29",
+    "value": 1163.31,
+    "units_sold": 78.0,
+    "revenue": 14541.35,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-04-30",
+    "value": 1230.36,
+    "units_sold": 82.0,
+    "revenue": 15379.5,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-05-01",
+    "value": 380.34599999999995,
+    "units_sold": 212.5,
+    "revenue": 15847.78,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-05-02",
+    "value": 1361.2,
+    "units_sold": 91.0,
+    "revenue": 17014.96,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-05-03",
+    "value": 1478.6,
+    "units_sold": 99.0,
+    "revenue": 18482.45,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-05-04",
+    "value": 1164.73,
+    "units_sold": 78.0,
+    "revenue": 14559.13,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-05-05",
+    "value": 1332.82,
+    "units_sold": 89.0,
+    "revenue": 16660.2,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-05-06",
+    "value": 1202.75,
+    "units_sold": 80.0,
+    "revenue": 15034.43,
+    "order_count": 48.0
+  },
+  {
+    "date": "2025-05-07",
+    "value": 1445.67,
+    "units_sold": 96.0,
+    "revenue": 18070.93,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-05-08",
+    "value": 1285.97,
+    "units_sold": 86.0,
+    "revenue": 16074.59,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-05-09",
+    "value": 1573.26,
+    "units_sold": 105.0,
+    "revenue": 19665.69,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-05-10",
+    "value": 1360.24,
+    "units_sold": 91.0,
+    "revenue": 17002.99,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-05-11",
+    "value": 1255.23,
+    "units_sold": 84.0,
+    "revenue": 15690.36,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-05-12",
+    "value": 1291.35,
+    "units_sold": 86.0,
+    "revenue": 16141.9,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-05-13",
+    "value": 1345.66,
+    "units_sold": 90.0,
+    "revenue": 16820.72,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-05-14",
+    "value": 1132.03,
+    "units_sold": 75.0,
+    "revenue": 14150.33,
+    "order_count": 45.0
+  },
+  {
+    "date": "2025-05-15",
+    "value": 1346.25,
+    "units_sold": 90.0,
+    "revenue": 16828.12,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-05-16",
+    "value": 1514.81,
+    "units_sold": 101.0,
+    "revenue": 18935.1,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-05-17",
+    "value": 1590.68,
+    "units_sold": 106.0,
+    "revenue": 19883.55,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-05-18",
+    "value": 1325.49,
+    "units_sold": 88.0,
+    "revenue": 16568.64,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-05-19",
+    "value": 1273.17,
+    "units_sold": 85.0,
+    "revenue": 15914.57,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-05-20",
+    "value": 1167.77,
+    "units_sold": 78.0,
+    "revenue": 14597.1,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-05-21",
+    "value": 1170.15,
+    "units_sold": 78.0,
+    "revenue": 14626.82,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-05-22",
+    "value": 1286.13,
+    "units_sold": 86.0,
+    "revenue": 16076.67,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-05-23",
+    "value": 1455.66,
+    "units_sold": 97.0,
+    "revenue": 18195.8,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-05-24",
+    "value": 1633.12,
+    "units_sold": 109.0,
+    "revenue": 20414.02,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-05-25",
+    "value": 1223.12,
+    "units_sold": 82.0,
+    "revenue": 15288.98,
+    "order_count": 49.0
+  },
+  {
+    "date": "2025-05-26",
+    "value": 1298.13,
+    "units_sold": 87.0,
+    "revenue": 16226.64,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-05-27",
+    "value": 1087.48,
+    "units_sold": 72.0,
+    "revenue": 13593.5,
+    "order_count": 43.0
+  },
+  {
+    "date": "2025-05-28",
+    "value": 1241.86,
+    "units_sold": 83.0,
+    "revenue": 15523.29,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-05-29",
+    "value": 1294.89,
+    "units_sold": 86.0,
+    "revenue": 16186.15,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-05-30",
+    "value": 1540.42,
+    "units_sold": 103.0,
+    "revenue": 19255.21,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-05-31",
+    "value": 1590.85,
+    "units_sold": 106.0,
+    "revenue": 19885.6,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-06-01",
+    "value": 1421.97,
+    "units_sold": 95.0,
+    "revenue": 17774.6,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-06-02",
+    "value": 1336.62,
+    "units_sold": 89.0,
+    "revenue": 16707.76,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-06-03",
+    "value": 1403.13,
+    "units_sold": 94.0,
+    "revenue": 17539.1,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-06-04",
+    "value": 1468.36,
+    "units_sold": 98.0,
+    "revenue": 18354.49,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-05",
+    "value": 1466.83,
+    "units_sold": 98.0,
+    "revenue": 18335.41,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-06",
+    "value": 1571.98,
+    "units_sold": 105.0,
+    "revenue": 19649.71,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-06-07",
+    "value": 1719.17,
+    "units_sold": 115.0,
+    "revenue": 21489.63,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-06-08",
+    "value": 1436.03,
+    "units_sold": 96.0,
+    "revenue": 17950.4,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-06-09",
+    "value": 1485.49,
+    "units_sold": 99.0,
+    "revenue": 18568.57,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-10",
+    "value": 1471.93,
+    "units_sold": 98.0,
+    "revenue": 18399.07,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-11",
+    "value": 1479.24,
+    "units_sold": 99.0,
+    "revenue": 18490.52,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-12",
+    "value": 1453.92,
+    "units_sold": 97.0,
+    "revenue": 18174.02,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-06-13",
+    "value": 1803.72,
+    "units_sold": 120.0,
+    "revenue": 22546.55,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-06-14",
+    "value": 1651.5,
+    "units_sold": 110.0,
+    "revenue": 20643.7,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-06-15",
+    "value": 1408.82,
+    "units_sold": 94.0,
+    "revenue": 17610.29,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-06-16",
+    "value": 1441.96,
+    "units_sold": 96.0,
+    "revenue": 18024.47,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-06-17",
+    "value": 1492.12,
+    "units_sold": 99.0,
+    "revenue": 18651.52,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-06-18",
+    "value": 1443.5,
+    "units_sold": 96.0,
+    "revenue": 18043.71,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-06-19",
+    "value": 1476.05,
+    "units_sold": 98.0,
+    "revenue": 18450.63,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-20",
+    "value": 1730.66,
+    "units_sold": 115.0,
+    "revenue": 21633.23,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-06-21",
+    "value": 1594.47,
+    "units_sold": 106.0,
+    "revenue": 19930.89,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-06-22",
+    "value": 1297.87,
+    "units_sold": 87.0,
+    "revenue": 16223.43,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-06-23",
+    "value": 1460.45,
+    "units_sold": 97.0,
+    "revenue": 18255.67,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-06-24",
+    "value": 1395.38,
+    "units_sold": 93.0,
+    "revenue": 17442.23,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-06-25",
+    "value": 1388.86,
+    "units_sold": 93.0,
+    "revenue": 17360.74,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-06-26",
+    "value": 1507.69,
+    "units_sold": 101.0,
+    "revenue": 18846.09,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-06-27",
+    "value": 1687.11,
+    "units_sold": 112.0,
+    "revenue": 21088.82,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-06-28",
+    "value": 1559.4,
+    "units_sold": 104.0,
+    "revenue": 19492.51,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-06-29",
+    "value": 1480.96,
+    "units_sold": 99.0,
+    "revenue": 18511.97,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-06-30",
+    "value": 1424.31,
+    "units_sold": 95.0,
+    "revenue": 17803.9,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-07-01",
+    "value": 1261.86,
+    "units_sold": 84.0,
+    "revenue": 15773.22,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-07-02",
+    "value": 1477.24,
+    "units_sold": 98.0,
+    "revenue": 18465.45,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-07-03",
+    "value": 1437.88,
+    "units_sold": 96.0,
+    "revenue": 17973.54,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-07-04",
+    "value": 1582.38,
+    "units_sold": 105.0,
+    "revenue": 19779.72,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-07-05",
+    "value": 1684.34,
+    "units_sold": 112.0,
+    "revenue": 21054.2,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-07-06",
+    "value": 1482.05,
+    "units_sold": 99.0,
+    "revenue": 18525.59,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-07-07",
+    "value": 1397.3,
+    "units_sold": 93.0,
+    "revenue": 17466.21,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-07-08",
+    "value": 1416.03,
+    "units_sold": 94.0,
+    "revenue": 17700.35,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-07-09",
+    "value": 1525.71,
+    "units_sold": 102.0,
+    "revenue": 19071.31,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-07-10",
+    "value": 1387.99,
+    "units_sold": 93.0,
+    "revenue": 17349.83,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-07-11",
+    "value": 1675.97,
+    "units_sold": 112.0,
+    "revenue": 20949.64,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-07-12",
+    "value": 1646.22,
+    "units_sold": 110.0,
+    "revenue": 20577.76,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-07-13",
+    "value": 1627.78,
+    "units_sold": 109.0,
+    "revenue": 20347.26,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-07-14",
+    "value": 1298.02,
+    "units_sold": 87.0,
+    "revenue": 16225.2,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-07-15",
+    "value": 1443.12,
+    "units_sold": 96.0,
+    "revenue": 18039.03,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-07-16",
+    "value": 1423.5,
+    "units_sold": 95.0,
+    "revenue": 17793.75,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-07-17",
+    "value": 1440.48,
+    "units_sold": 96.0,
+    "revenue": 18006.05,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-07-18",
+    "value": 1801.13,
+    "units_sold": 120.0,
+    "revenue": 22514.09,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-07-19",
+    "value": 1648.81,
+    "units_sold": 110.0,
+    "revenue": 20610.18,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-07-20",
+    "value": 4073.2,
+    "units_sold": 32.699999999999996,
+    "revenue": 20365.94,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-07-21",
+    "value": 1415.13,
+    "units_sold": 94.0,
+    "revenue": 17689.1,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-07-22",
+    "value": 1419.04,
+    "units_sold": 95.0,
+    "revenue": 17738.01,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-07-23",
+    "value": 1412.23,
+    "units_sold": 94.0,
+    "revenue": 17652.9,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-07-24",
+    "value": 1396.74,
+    "units_sold": 93.0,
+    "revenue": 17459.31,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-07-25",
+    "value": 1657.5,
+    "units_sold": 110.0,
+    "revenue": 20718.73,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-07-26",
+    "value": 1630.39,
+    "units_sold": 109.0,
+    "revenue": 20379.93,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-07-27",
+    "value": 1469.7,
+    "units_sold": 98.0,
+    "revenue": 18371.24,
+    "order_count": 59.0
+  },
+  {
+    "date": "2025-07-28",
+    "value": 1285.6,
+    "units_sold": 86.0,
+    "revenue": 16069.97,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-07-29",
+    "value": 1554.7,
+    "units_sold": 104.0,
+    "revenue": 19433.72,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-07-30",
+    "value": 1441.64,
+    "units_sold": 96.0,
+    "revenue": 18020.5,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-07-31",
+    "value": 1594.93,
+    "units_sold": 106.0,
+    "revenue": 19936.66,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-08-01",
+    "value": 1575.43,
+    "units_sold": 105.0,
+    "revenue": 19692.89,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-08-02",
+    "value": 1679.9,
+    "units_sold": 112.0,
+    "revenue": 20998.79,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-08-03",
+    "value": 1710.2,
+    "units_sold": 114.0,
+    "revenue": 21377.44,
+    "order_count": 68.0
+  },
+  {
+    "date": "2025-08-04",
+    "value": 1387.92,
+    "units_sold": 93.0,
+    "revenue": 17349.02,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-08-05",
+    "value": 1278.38,
+    "units_sold": 85.0,
+    "revenue": 15979.7,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-08-06",
+    "value": 1414.78,
+    "units_sold": 94.0,
+    "revenue": 17684.74,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-08-07",
+    "value": 1496.8,
+    "units_sold": 100.0,
+    "revenue": 18709.99,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-08-08",
+    "value": 1714.97,
+    "units_sold": 114.0,
+    "revenue": 21437.09,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-08-09",
+    "value": 1763.23,
+    "units_sold": 118.0,
+    "revenue": 22040.37,
+    "order_count": 71.0
+  },
+  {
+    "date": "2025-08-10",
+    "value": 1439.94,
+    "units_sold": 96.0,
+    "revenue": 17999.24,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-08-11",
+    "value": 1332.82,
+    "units_sold": 89.0,
+    "revenue": 16660.25,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-08-12",
+    "value": 1366.7,
+    "units_sold": 91.0,
+    "revenue": 17083.72,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-08-13",
+    "value": 1561.22,
+    "units_sold": 104.0,
+    "revenue": 19515.22,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-08-14",
+    "value": 1499.75,
+    "units_sold": 100.0,
+    "revenue": 18746.91,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-08-15",
+    "value": 1506.44,
+    "units_sold": 100.0,
+    "revenue": 18830.56,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-08-16",
+    "value": 1660.7,
+    "units_sold": 111.0,
+    "revenue": 20758.7,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-08-17",
+    "value": 1575.85,
+    "units_sold": 105.0,
+    "revenue": 19698.17,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-08-18",
+    "value": 1634.62,
+    "units_sold": 109.0,
+    "revenue": 20432.8,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-08-19",
+    "value": 1449.93,
+    "units_sold": 97.0,
+    "revenue": 18124.19,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-08-20",
+    "value": 1490.24,
+    "units_sold": 99.0,
+    "revenue": 18628.05,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-08-21",
+    "value": 1366.78,
+    "units_sold": 91.0,
+    "revenue": 17084.79,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-08-22",
+    "value": 1599.04,
+    "units_sold": 107.0,
+    "revenue": 19988.01,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-08-23",
+    "value": 1670.75,
+    "units_sold": 111.0,
+    "revenue": 20884.42,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-08-24",
+    "value": 1507.76,
+    "units_sold": 101.0,
+    "revenue": 18846.95,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-08-25",
+    "value": 1514.41,
+    "units_sold": 101.0,
+    "revenue": 18930.18,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-08-26",
+    "value": 1370.24,
+    "units_sold": 91.0,
+    "revenue": 17128.04,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-08-27",
+    "value": 1376.84,
+    "units_sold": 92.0,
+    "revenue": 17210.56,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-08-28",
+    "value": 1407.28,
+    "units_sold": 94.0,
+    "revenue": 17590.97,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-08-29",
+    "value": 1577.44,
+    "units_sold": 105.0,
+    "revenue": 19718.03,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-08-30",
+    "value": 1721.97,
+    "units_sold": 115.0,
+    "revenue": 21524.66,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-08-31",
+    "value": 1286.02,
+    "units_sold": 86.0,
+    "revenue": 16075.22,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-09-01",
+    "value": 1294.84,
+    "units_sold": 86.0,
+    "revenue": 16185.47,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-09-02",
+    "value": 1297.99,
+    "units_sold": 87.0,
+    "revenue": 16224.88,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-09-03",
+    "value": 1444.26,
+    "units_sold": 96.0,
+    "revenue": 18053.26,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-09-04",
+    "value": 1328.7,
+    "units_sold": 89.0,
+    "revenue": 16608.8,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-09-05",
+    "value": 1603.6,
+    "units_sold": 107.0,
+    "revenue": 20045.03,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-09-06",
+    "value": 1492.08,
+    "units_sold": 99.0,
+    "revenue": 18651.0,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-09-07",
+    "value": 1264.95,
+    "units_sold": 84.0,
+    "revenue": 15811.85,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-09-08",
+    "value": 1271.05,
+    "units_sold": 85.0,
+    "revenue": 15888.11,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-09-09",
+    "value": 1387.69,
+    "units_sold": 93.0,
+    "revenue": 17346.09,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-09-10",
+    "value": 1405.54,
+    "units_sold": 94.0,
+    "revenue": 17569.22,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-09-11",
+    "value": 1365.49,
+    "units_sold": 91.0,
+    "revenue": 17068.65,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-09-12",
+    "value": 1793.42,
+    "units_sold": 120.0,
+    "revenue": 22417.77,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-09-13",
+    "value": 1524.91,
+    "units_sold": 102.0,
+    "revenue": 19061.41,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-09-14",
+    "value": 1377.63,
+    "units_sold": 92.0,
+    "revenue": 17220.35,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-09-15",
+    "value": 1353.11,
+    "units_sold": 90.0,
+    "revenue": 16913.84,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-09-16",
+    "value": 1251.25,
+    "units_sold": 83.0,
+    "revenue": 15640.61,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-09-17",
+    "value": 1514.79,
+    "units_sold": 101.0,
+    "revenue": 18934.92,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-09-18",
+    "value": 1450.53,
+    "units_sold": 97.0,
+    "revenue": 18131.6,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-09-19",
+    "value": 1418.54,
+    "units_sold": 95.0,
+    "revenue": 17731.77,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-09-20",
+    "value": 1499.01,
+    "units_sold": 100.0,
+    "revenue": 18737.65,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-09-21",
+    "value": 1365.77,
+    "units_sold": 91.0,
+    "revenue": 17072.09,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-09-22",
+    "value": 1394.65,
+    "units_sold": 93.0,
+    "revenue": 17433.18,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-09-23",
+    "value": 1164.62,
+    "units_sold": 78.0,
+    "revenue": 14557.8,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-09-24",
+    "value": 1152.56,
+    "units_sold": 77.0,
+    "revenue": 14406.94,
+    "order_count": 46.0
+  },
+  {
+    "date": "2025-09-25",
+    "value": 1180.99,
+    "units_sold": 79.0,
+    "revenue": 14762.38,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-09-26",
+    "value": 1528.31,
+    "units_sold": 102.0,
+    "revenue": 19103.89,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-09-27",
+    "value": 1526.24,
+    "units_sold": 102.0,
+    "revenue": 19078.05,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-09-28",
+    "value": 1362.62,
+    "units_sold": 91.0,
+    "revenue": 17032.72,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-09-29",
+    "value": 1273.93,
+    "units_sold": 85.0,
+    "revenue": 15924.08,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-09-30",
+    "value": 1178.06,
+    "units_sold": 79.0,
+    "revenue": 14725.76,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-10-01",
+    "value": 1174.66,
+    "units_sold": 78.0,
+    "revenue": 14683.2,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-10-02",
+    "value": 1363.33,
+    "units_sold": 91.0,
+    "revenue": 17041.69,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-10-03",
+    "value": 1567.1,
+    "units_sold": 104.0,
+    "revenue": 19588.8,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-10-04",
+    "value": 1617.44,
+    "units_sold": 108.0,
+    "revenue": 20217.99,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-10-05",
+    "value": 1401.76,
+    "units_sold": 93.0,
+    "revenue": 17522.05,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-10-06",
+    "value": 1323.74,
+    "units_sold": 88.0,
+    "revenue": 16546.78,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-10-07",
+    "value": 1387.44,
+    "units_sold": 92.0,
+    "revenue": 17343.01,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-10-08",
+    "value": 398.727,
+    "units_sold": 222.5,
+    "revenue": 16613.63,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-10-09",
+    "value": 1287.63,
+    "units_sold": 86.0,
+    "revenue": 16095.41,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-10-10",
+    "value": 1499.35,
+    "units_sold": 100.0,
+    "revenue": 18741.92,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-10-11",
+    "value": 1494.72,
+    "units_sold": 100.0,
+    "revenue": 18683.94,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-10-12",
+    "value": 1168.74,
+    "units_sold": 78.0,
+    "revenue": 14609.26,
+    "order_count": 47.0
+  },
+  {
+    "date": "2025-10-13",
+    "value": 1355.01,
+    "units_sold": 90.0,
+    "revenue": 16937.58,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-10-14",
+    "value": 1302.99,
+    "units_sold": 87.0,
+    "revenue": 16287.39,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-10-15",
+    "value": 1314.52,
+    "units_sold": 88.0,
+    "revenue": 16431.48,
+    "order_count": 53.0
+  },
+  {
+    "date": "2025-10-16",
+    "value": 1286.89,
+    "units_sold": 86.0,
+    "revenue": 16086.16,
+    "order_count": 51.0
+  },
+  {
+    "date": "2025-10-17",
+    "value": 1574.24,
+    "units_sold": 105.0,
+    "revenue": 19678.05,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-10-18",
+    "value": 1682.35,
+    "units_sold": 112.0,
+    "revenue": 21029.37,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-10-19",
+    "value": 1348.56,
+    "units_sold": 90.0,
+    "revenue": 16857.01,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-10-20",
+    "value": 1305.39,
+    "units_sold": 87.0,
+    "revenue": 16317.37,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-10-21",
+    "value": 1239.18,
+    "units_sold": 83.0,
+    "revenue": 15489.8,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-10-22",
+    "value": 1341.42,
+    "units_sold": 89.0,
+    "revenue": 16767.74,
+    "order_count": 54.0
+  },
+  {
+    "date": "2025-10-23",
+    "value": 1246.32,
+    "units_sold": 83.0,
+    "revenue": 15578.98,
+    "order_count": 50.0
+  },
+  {
+    "date": "2025-10-24",
+    "value": 1537.98,
+    "units_sold": 103.0,
+    "revenue": 19224.74,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-10-25",
+    "value": 1553.39,
+    "units_sold": 104.0,
+    "revenue": 19417.43,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-10-26",
+    "value": 1496.57,
+    "units_sold": 100.0,
+    "revenue": 18707.18,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-10-27",
+    "value": 1424.98,
+    "units_sold": 95.0,
+    "revenue": 17812.22,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-10-28",
+    "value": 1372.72,
+    "units_sold": 92.0,
+    "revenue": 17159.03,
+    "order_count": 55.0
+  },
+  {
+    "date": "2025-10-29",
+    "value": 1293.46,
+    "units_sold": 86.0,
+    "revenue": 16168.3,
+    "order_count": 52.0
+  },
+  {
+    "date": "2025-10-30",
+    "value": 1404.59,
+    "units_sold": 94.0,
+    "revenue": 17557.42,
+    "order_count": 56.0
+  },
+  {
+    "date": "2025-10-31",
+    "value": 1460.35,
+    "units_sold": 97.0,
+    "revenue": 18254.37,
+    "order_count": 58.0
+  },
+  {
+    "date": "2025-11-01",
+    "value": 1876.96,
+    "units_sold": 125.0,
+    "revenue": 23461.96,
+    "order_count": 75.0
+  },
+  {
+    "date": "2025-11-02",
+    "value": 1686.0,
+    "units_sold": 112.0,
+    "revenue": 21074.99,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-11-03",
+    "value": 1591.69,
+    "units_sold": 106.0,
+    "revenue": 19896.09,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-11-04",
+    "value": 1753.45,
+    "units_sold": 117.0,
+    "revenue": 21918.13,
+    "order_count": 70.0
+  },
+  {
+    "date": "2025-11-05",
+    "value": 1699.39,
+    "units_sold": 113.0,
+    "revenue": 21242.37,
+    "order_count": 68.0
+  },
+  {
+    "date": "2025-11-06",
+    "value": 1502.28,
+    "units_sold": 100.0,
+    "revenue": 18778.52,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-11-07",
+    "value": 1899.23,
+    "units_sold": 127.0,
+    "revenue": 23740.36,
+    "order_count": 76.0
+  },
+  {
+    "date": "2025-11-08",
+    "value": 1822.91,
+    "units_sold": 122.0,
+    "revenue": 22786.34,
+    "order_count": 73.0
+  },
+  {
+    "date": "2025-11-09",
+    "value": 1656.11,
+    "units_sold": 110.0,
+    "revenue": 20701.38,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-11-10",
+    "value": 1693.76,
+    "units_sold": 113.0,
+    "revenue": 21172.01,
+    "order_count": 68.0
+  },
+  {
+    "date": "2025-11-11",
+    "value": 1628.24,
+    "units_sold": 109.0,
+    "revenue": 20353.03,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-11-12",
+    "value": 1494.37,
+    "units_sold": 100.0,
+    "revenue": 18679.6,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-11-13",
+    "value": 1565.33,
+    "units_sold": 104.0,
+    "revenue": 19566.68,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-11-14",
+    "value": 1920.31,
+    "units_sold": 128.0,
+    "revenue": 24003.87,
+    "order_count": 77.0
+  },
+  {
+    "date": "2025-11-15",
+    "value": 1963.1,
+    "units_sold": 131.0,
+    "revenue": 24538.7,
+    "order_count": 79.0
+  },
+  {
+    "date": "2025-11-16",
+    "value": 1811.75,
+    "units_sold": 121.0,
+    "revenue": 22646.9,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-11-17",
+    "value": 1804.25,
+    "units_sold": 120.0,
+    "revenue": 22553.17,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-11-18",
+    "value": 1436.06,
+    "units_sold": 96.0,
+    "revenue": 17950.71,
+    "order_count": 57.0
+  },
+  {
+    "date": "2025-11-19",
+    "value": 1722.56,
+    "units_sold": 115.0,
+    "revenue": 21531.98,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-11-20",
+    "value": 1508.2,
+    "units_sold": 101.0,
+    "revenue": 18852.46,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-11-21",
+    "value": 1991.09,
+    "units_sold": 133.0,
+    "revenue": 24888.6,
+    "order_count": 80.0
+  },
+  {
+    "date": "2025-11-22",
+    "value": 1882.77,
+    "units_sold": 126.0,
+    "revenue": 23534.6,
+    "order_count": 75.0
+  },
+  {
+    "date": "2025-11-23",
+    "value": 1571.71,
+    "units_sold": 105.0,
+    "revenue": 19646.33,
+    "order_count": 63.0
+  },
+  {
+    "date": "2025-11-24",
+    "value": 1824.29,
+    "units_sold": 122.0,
+    "revenue": 22803.65,
+    "order_count": 73.0
+  },
+  {
+    "date": "2025-11-25",
+    "value": 1655.52,
+    "units_sold": 110.0,
+    "revenue": 20693.97,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-11-26",
+    "value": 1513.21,
+    "units_sold": 101.0,
+    "revenue": 18915.1,
+    "order_count": 61.0
+  },
+  {
+    "date": "2025-11-27",
+    "value": 506.544,
+    "units_sold": 33.9,
+    "revenue": 21105.97,
+    "order_count": 68.0
+  },
+  {
+    "date": "2025-11-28",
+    "value": 1807.01,
+    "units_sold": 120.0,
+    "revenue": 22587.61,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-11-29",
+    "value": 1874.9,
+    "units_sold": 125.0,
+    "revenue": 23436.3,
+    "order_count": 75.0
+  },
+  {
+    "date": "2025-11-30",
+    "value": 1629.28,
+    "units_sold": 109.0,
+    "revenue": 20366.06,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-12-01",
+    "value": 1776.88,
+    "units_sold": 118.0,
+    "revenue": 22210.99,
+    "order_count": 71.0
+  },
+  {
+    "date": "2025-12-02",
+    "value": 1493.64,
+    "units_sold": 100.0,
+    "revenue": 18670.46,
+    "order_count": 60.0
+  },
+  {
+    "date": "2025-12-03",
+    "value": 1693.39,
+    "units_sold": 113.0,
+    "revenue": 21167.41,
+    "order_count": 68.0
+  },
+  {
+    "date": "2025-12-04",
+    "value": 1813.64,
+    "units_sold": 121.0,
+    "revenue": 22670.44,
+    "order_count": 73.0
+  },
+  {
+    "date": "2025-12-05",
+    "value": 1802.84,
+    "units_sold": 120.0,
+    "revenue": 22535.54,
+    "order_count": 72.0
+  },
+  {
+    "date": "2025-12-06",
+    "value": 1886.35,
+    "units_sold": 126.0,
+    "revenue": 23579.4,
+    "order_count": 75.0
+  },
+  {
+    "date": "2025-12-07",
+    "value": 1686.16,
+    "units_sold": 112.0,
+    "revenue": 21077.0,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-08",
+    "value": 1615.32,
+    "units_sold": 108.0,
+    "revenue": 20191.55,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-12-09",
+    "value": 1662.83,
+    "units_sold": 111.0,
+    "revenue": 20785.39,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-10",
+    "value": 1679.26,
+    "units_sold": 112.0,
+    "revenue": 20990.8,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-11",
+    "value": 1596.5,
+    "units_sold": 106.0,
+    "revenue": 19956.23,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-12-12",
+    "value": 2013.46,
+    "units_sold": 134.0,
+    "revenue": 25168.27,
+    "order_count": 81.0
+  },
+  {
+    "date": "2025-12-13",
+    "value": 1936.33,
+    "units_sold": 129.0,
+    "revenue": 24204.11,
+    "order_count": 77.0
+  },
+  {
+    "date": "2025-12-14",
+    "value": 1660.13,
+    "units_sold": 111.0,
+    "revenue": 20751.64,
+    "order_count": 66.0
+  },
+  {
+    "date": "2025-12-15",
+    "value": 1623.07,
+    "units_sold": 108.0,
+    "revenue": 20288.33,
+    "order_count": 65.0
+  },
+  {
+    "date": "2025-12-16",
+    "value": 1551.75,
+    "units_sold": 103.0,
+    "revenue": 19396.89,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-12-17",
+    "value": 1773.48,
+    "units_sold": 118.0,
+    "revenue": 22168.44,
+    "order_count": 71.0
+  },
+  {
+    "date": "2025-12-18",
+    "value": 1663.78,
+    "units_sold": 111.0,
+    "revenue": 20797.27,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-19",
+    "value": 1912.76,
+    "units_sold": 128.0,
+    "revenue": 23909.44,
+    "order_count": 77.0
+  },
+  {
+    "date": "2025-12-20",
+    "value": 1861.74,
+    "units_sold": 124.0,
+    "revenue": 23271.79,
+    "order_count": 74.0
+  },
+  {
+    "date": "2025-12-21",
+    "value": 1726.31,
+    "units_sold": 115.0,
+    "revenue": 21578.91,
+    "order_count": 69.0
+  },
+  {
+    "date": "2025-12-22",
+    "value": 1668.22,
+    "units_sold": 111.0,
+    "revenue": 20852.77,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-23",
+    "value": 1679.11,
+    "units_sold": 112.0,
+    "revenue": 20988.85,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-24",
+    "value": 1663.84,
+    "units_sold": 111.0,
+    "revenue": 20798.04,
+    "order_count": 67.0
+  },
+  {
+    "date": "2025-12-25",
+    "value": 1745.37,
+    "units_sold": 116.0,
+    "revenue": 21817.09,
+    "order_count": 70.0
+  },
+  {
+    "date": "2025-12-26",
+    "value": 1933.29,
+    "units_sold": 129.0,
+    "revenue": 24166.13,
+    "order_count": 77.0
+  },
+  {
+    "date": "2025-12-27",
+    "value": 1870.67,
+    "units_sold": 125.0,
+    "revenue": 23383.39,
+    "order_count": 75.0
+  },
+  {
+    "date": "2025-12-28",
+    "value": 1611.72,
+    "units_sold": 107.0,
+    "revenue": 20146.47,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-12-29",
+    "value": 1605.79,
+    "units_sold": 107.0,
+    "revenue": 20072.38,
+    "order_count": 64.0
+  },
+  {
+    "date": "2025-12-30",
+    "value": 1562.24,
+    "units_sold": 104.0,
+    "revenue": 19528.01,
+    "order_count": 62.0
+  },
+  {
+    "date": "2025-12-31",
+    "value": 1603.24,
+    "units_sold": 107.0,
+    "revenue": 20040.51,
+    "order_count": 64.0
+  }
+]

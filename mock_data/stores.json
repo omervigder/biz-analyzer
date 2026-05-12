@@ -1,0 +1,22 @@
+[
+  {"store_id": 1, "name": "Downtown Flagship", "lat": 41.8827, "lon": -87.6233, "floor_area_sqft": 45000, "attraction_weight": 4.5, "region": "Chicago-Central"},
+  {"store_id": 2, "name": "Lincoln Park", "lat": 41.9214, "lon": -87.6513, "floor_area_sqft": 32000, "attraction_weight": 3.5, "region": "Chicago-North"},
+  {"store_id": 3, "name": "Lakeview", "lat": 41.9430, "lon": -87.6530, "floor_area_sqft": 28000, "attraction_weight": 3.2, "region": "Chicago-North"},
+  {"store_id": 4, "name": "Hyde Park", "lat": 41.7943, "lon": -87.5907, "floor_area_sqft": 25000, "attraction_weight": 2.8, "region": "Chicago-South"},
+  {"store_id": 5, "name": "Wicker Park", "lat": 41.9088, "lon": -87.6796, "floor_area_sqft": 22000, "attraction_weight": 3.0, "region": "Chicago-West"},
+  {"store_id": 6, "name": "Evanston", "lat": 42.0451, "lon": -87.6877, "floor_area_sqft": 35000, "attraction_weight": 3.8, "region": "North-Suburbs"},
+  {"store_id": 7, "name": "Oak Park", "lat": 41.8850, "lon": -87.7845, "floor_area_sqft": 30000, "attraction_weight": 3.3, "region": "West-Suburbs"},
+  {"store_id": 8, "name": "Naperville", "lat": 41.7508, "lon": -88.1535, "floor_area_sqft": 42000, "attraction_weight": 4.2, "region": "West-Suburbs"},
+  {"store_id": 9, "name": "Schaumburg", "lat": 42.0334, "lon": -88.0834, "floor_area_sqft": 38000, "attraction_weight": 4.0, "region": "NW-Suburbs"},
+  {"store_id": 10, "name": "Orland Park", "lat": 41.6303, "lon": -87.8539, "floor_area_sqft": 36000, "attraction_weight": 3.7, "region": "South-Suburbs"},
+  {"store_id": 11, "name": "Skokie", "lat": 42.0324, "lon": -87.7416, "floor_area_sqft": 27000, "attraction_weight": 3.0, "region": "North-Suburbs"},
+  {"store_id": 12, "name": "Arlington Heights", "lat": 42.0884, "lon": -87.9806, "floor_area_sqft": 33000, "attraction_weight": 3.5, "region": "NW-Suburbs"},
+  {"store_id": 13, "name": "Downers Grove", "lat": 41.7959, "lon": -88.0112, "floor_area_sqft": 29000, "attraction_weight": 3.2, "region": "West-Suburbs"},
+  {"store_id": 14, "name": "Tinley Park", "lat": 41.5731, "lon": -87.7845, "floor_area_sqft": 31000, "attraction_weight": 3.3, "region": "South-Suburbs"},
+  {"store_id": 15, "name": "Glenview", "lat": 42.0697, "lon": -87.7878, "floor_area_sqft": 26000, "attraction_weight": 2.9, "region": "North-Suburbs"},
+  {"store_id": 16, "name": "Joliet", "lat": 41.5250, "lon": -88.0817, "floor_area_sqft": 40000, "attraction_weight": 4.0, "region": "SW-Suburbs"},
+  {"store_id": 17, "name": "Waukegan", "lat": 42.3636, "lon": -87.8448, "floor_area_sqft": 24000, "attraction_weight": 2.7, "region": "Far-North"},
+  {"store_id": 18, "name": "Aurora", "lat": 41.7606, "lon": -88.3201, "floor_area_sqft": 37000, "attraction_weight": 3.8, "region": "Far-West"},
+  {"store_id": 19, "name": "Elgin", "lat": 42.0354, "lon": -88.2826, "floor_area_sqft": 28000, "attraction_weight": 3.1, "region": "Far-NW"},
+  {"store_id": 20, "name": "Hammond IN", "lat": 41.5833, "lon": -87.5000, "floor_area_sqft": 34000, "attraction_weight": 3.5, "region": "Indiana"}
+]

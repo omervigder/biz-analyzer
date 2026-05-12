@@ -1,0 +1,34 @@
+cubes:
+  - name: competitors
+    sql_table: gold.competitors
+
+    measures:
+      - name: competitor_count
+        type: count
+        description: Total number of competitor locations
+
+    dimensions:
+      - name: osm_id
+        type: number
+        sql: osm_id
+        primary_key: true
+
+      - name: name
+        type: string
+        sql: name
+
+      - name: lat
+        type: number
+        sql: lat
+
+      - name: lon
+        type: number
+        sql: lon
+
+      - name: category
+        type: string
+        sql: category
+
+      - name: brand
+        type: string
+        sql: brand
